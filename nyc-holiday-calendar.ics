@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Holiday Family Tour 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYC Holiday Family Tour (Dec 23-26, 2026)
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:nyc2026-book-reminder@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261219T100000
+DTEND;TZID=America/New_York:20261219T110000
+SUMMARY:🚨 Book NYC Tickets & Flushing Tables for 7
+DESCRIPTION:Book ASAP (4 days out):\n1. Rockefeller Rink (Dec 25 9:30 AM): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. Empire State Building (Dec 25 3:45 PM): https://www.esbnyc.com/buy-tickets\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d1-drive@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261223T080000
+DTEND;TZID=America/New_York:20261223T123000
+SUMMARY:🚗 Drive: Lexington, MA → DoubleTree LGA (Stop: Rein's Deli CT)
+LOCATION:104-04 Ditmars Blvd, East Elmhurst, NY 11369
+DESCRIPTION:~215 mi (3.5-4.5 hrs) via I-90 W -> I-84 W -> I-684 S -> Hutchinson Pkwy -> Whitestone Bridge. Halfway senior break at Rein's Deli (Vernon, CT, I-84 Exit 65). Drop bags at DoubleTree & grab warm cookies!
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d1-lunch@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261223T131500
+DTEND;TZID=America/New_York:20261223T144500
+SUMMARY:🥟 Flushing Meal #1: Royal Queen Dim Sum / Soup Dumplings
+LOCATION:136-20 Roosevelt Ave, Flushing, NY 11354
+DESCRIPTION:Park inside New World Mall Garage -> elevator right up to Royal Queen (3F) for lazy-Susan dim sum, or Shanghai You Garden / Nan Xiang Xiao Long Bao.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d1-gantry@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261223T173000
+DTEND;TZID=America/New_York:20261223T181500
+SUMMARY:🌉 Sunset Skyline: Gantry Plaza State Park (LIC)
+LOCATION:4-09 47th Rd, Long Island City, NY 11101
+DESCRIPTION:15 min from hotel! Flat waterfront pier with unobstructed views of Empire State & Chrysler Building. Free parking.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d1-dyker@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261223T184500
+DTEND;TZID=America/New_York:20261223T200000
+SUMMARY:✨ Dyker Heights Christmas Lights (Brooklyn)
+LOCATION:84th St & 12th Ave, Brooklyn, NY 11228
+DESCRIPTION:Cruise 84th St in the heated car first for the 3 seniors, then optional flat 15-min stroll. (Skip straight to Hot Pot if tired from driving!)
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d1-dinner@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261223T203000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:🍲 Flushing Meal #2: Haidilao Hot Pot (Tangram Mall)
+LOCATION:133-33 39th Ave, Flushing, NY 11354
+DESCRIPTION:Phone: (917) 231-8888 | Reserve: https://www.haidilaoflushingreserve.com — Live Kung Fu Noodle dance for kids & gentle tomato/herbal broths for seniors!
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d2-met@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261224T100000
+DTEND;TZID=America/New_York:20261224T133000
+SUMMARY:🏛️ The Metropolitan Museum of Art (Christmas Eve!)
+LOCATION:1000 Fifth Ave, New York, NY 10028
+DESCRIPTION:Cross FREE Queensboro Bridge (Upper Roadway -> E 62nd St) to avoid $9 Congestion & $24 RFK tolls! Drop seniors at step-free 81st St door (free wheelchairs!). Highlights: Christmas Tree & Crèche (Gal 305), Temple of Dendur (131), Arms & Armor (371), Astor Chinese Garden Court (217).
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d2-cp@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261224T134500
+DTEND;TZID=America/New_York:20261224T151500
+SUMMARY:🌳 Central Park Stroll & Blanketed Pedicabs
+LOCATION:Bethesda Terrace, Central Park, New York, NY 10024
+DESCRIPTION:Hire 2 blanketed pedicabs (~30 min) right outside The Met so seniors effortlessly see Bethesda Fountain & Bow Bridge.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d2-5th@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T174500
+SUMMARY:🎄 5th Ave Holiday Windows, Saks Light Show & St. Patrick's
+LOCATION:Fifth Ave & 50th St, New York, NY 10022
+DESCRIPTION:Leave car parked in UES; ride M1-M4 bus or 2 cabs down 5th Ave to avoid Christmas Eve gridlock & $9 toll. Warm up inside St. Patrick's Cathedral!
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d2-dinner@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261224T184500
+DTEND;TZID=America/New_York:20261224T203000
+SUMMARY:🦆 Flushing Meal #3: Christmas Eve Banquet at Jiang Nan
+LOCATION:133-42 39th Ave, Flushing, NY 11354
+DESCRIPTION:Phone: (718) 353-8855 | Michelin-recommended Peking Duck & grilled whole fish.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d3-rock@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T114500
+SUMMARY:⛸️ Rockefeller Christmas Tree & Morning Ice Skating
+LOCATION:45 Rockefeller Plaza, New York, NY 10111
+DESCRIPTION:Tree lit 24 HOURS on Christmas Day! NYC street parking meters are FREE Dec 25 ($9 Congestion below 60th still applies). Seniors watch warmly from Channel Gardens / 30 Rock Concourse.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d3-bryant@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261225T120000
+DTEND;TZID=America/New_York:20261225T143000
+SUMMARY:❄️ Grand Central Whispering Gallery & Bryant Park Winter Village
+LOCATION:42nd St & 6th Ave, New York, NY 10018
+DESCRIPTION:Test Grand Central's Whispering Gallery outside Oyster Bar, warm lunch at Bryant Park Lodge & Holiday Shops (open 12-5 PM Christmas Day).
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d3-esb@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261225T154500
+DTEND;TZID=America/New_York:20261225T173000
+SUMMARY:🏙️ Empire State Building — Daylight → 4:33 PM Sunset → Night
+LOCATION:20 W 34th St, New York, NY 10001
+DESCRIPTION:Timed entry 3:45 PM catches Daylight, 4:33 PM Sunset & Christmas lights in one visit! Heated indoor 80th-fl deck for seniors + King Kong hands on 2nd fl for kids.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d3-dinner@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261225T183000
+DTEND;TZID=America/New_York:20261225T203000
+SUMMARY:🏮 Flushing Meal #4: Christmas Night Dinner at CheLi + Meet Fresh
+LOCATION:136-20 38th Ave, Flushing, NY 11354
+DESCRIPTION:Michelin-listed Shanghainese (Longjing tea chicken, braised pork belly) followed by warm taro balls at Meet Fresh!
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d4-dimsum@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261226T083000
+DTEND;TZID=America/New_York:20261226T094500
+SUMMARY:🥟 Checkout + Farewell Flushing Dim Sum (Asian Jewels)
+LOCATION:133-30 39th Ave, Flushing, NY 11354
+DESCRIPTION:Checkout DoubleTree LGA with luggage packed, grab farewell dim sum + Fay Da bakery snacks for the road!
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d4-amdream@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261226T103000
+DTEND;TZID=America/New_York:20261226T151500
+SUMMARY:🎡 American Dream Mall (NJ) — Kids Coasters + Seniors Dream Wheel/SEA LIFE
+LOCATION:1 American Dream Way, East Rutherford, NJ 07073
+DESCRIPTION:Westbound GW Bridge into NJ is FREE! Park Deck A/B ($5 flat, keeps luggage safe). Kids: Nickelodeon Universe / Big SNOW; Seniors: SEA LIFE & The Garden; All 7: Heated Dream Wheel + Asian Food Hall / H Mart lunch.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d4-home@travel
+DTSTAMP:20261218T230000Z
+DTSTART;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T194500
+SUMMARY:🏠 Drive Home: American Dream NJ → Lexington, MA (Mario Cuomo Hack)
+LOCATION:Lexington, MA
+DESCRIPTION:Skip the $23.30 eastbound GW Bridge! Head north via Palisades Pkwy / I-87 over Mario Cuomo Bridge (~$9) -> I-287 E -> I-684 N -> I-84 E -> I-90 E (~220 mi, home ~7:45 PM).
+END:VEVENT
+END:VCALENDAR
