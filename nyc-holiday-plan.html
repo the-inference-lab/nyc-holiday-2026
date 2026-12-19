@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="googlebot" content="noindex, nofollow" />
   <title>New York at Christmas · 纽约圣诞家旅 · Dec 23–26, 2026</title>
@@ -53,6 +53,10 @@
     }
     img { display: block; max-width: 100%; }
     a { color: inherit; }
+    button, a, .day-card, .stop-item, label {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
 
     @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes haloPulse { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(2.15); opacity: 0; } }
@@ -318,8 +322,9 @@
     .deal-price { padding: 10px 12px; background: var(--paper); border: 1px solid var(--border); font-size: 13px; }
     .deal-notes { font-size: 13px; color: var(--ink-muted); display: grid; gap: 5px; }
     .deal-notes strong { color: var(--ink); }
-    .matrix-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; overflow-x: auto; }
-    .ed-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 600px; }
+    .matrix-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 0 4px; }
+    .ed-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 580px; }
     .ed-table th, .ed-table td { padding: 10px 8px; text-align: left; border-bottom: 1px solid var(--border); }
     .ed-table th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
 
@@ -339,6 +344,7 @@
     .inline-link:hover { text-decoration: underline; }
 
     .calc-layout { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 22px; align-items: start; }
+    .calc-summary { position: sticky; top: 76px; }
     .panel-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
     .calc-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13.3px; }
     .calc-row:last-child { border-bottom: 0; }
@@ -354,22 +360,99 @@
     .m-btn { background: var(--paper); border: 1px solid var(--border); color: var(--ink); padding: 6px 10px; border-radius: var(--radius); font-size: 11.5px; font-weight: 600; cursor: pointer; }
     .m-btn.active { background: var(--pine); color: #faf8f4; border-color: var(--pine); }
 
-    .site-footer { background: var(--pine); color: rgba(245,241,232,0.72); padding: 34px 0; font-size: 12.5px; }
+    .site-footer { background: var(--pine); color: rgba(245,241,232,0.72); padding: 34px 0 calc(34px + env(safe-area-inset-bottom)); font-size: 12.5px; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
     .footer-brand { font-family: var(--serif); font-size: 22px; color: #faf8f4; font-weight: 600; }
 
     @media (max-width: 1020px) {
-      .day-strip { grid-template-columns: repeat(2, 1fr); }
+      .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .itinerary-split, .food-hero, .calc-layout { grid-template-columns: 1fr; }
-      .pro-map-card { position: static; }
-      .pro-map-stage { height: 360px; }
+      .pro-map-card, .calc-summary { position: static; }
+      .pro-map-stage { height: 340px; }
+    }
+    @media (max-width: 820px) {
+      .header-inner { flex-wrap: wrap; padding: 10px 16px 0; gap: 8px 12px; }
+      .brand-name { font-size: 18px; }
+      .brand-sub { font-size: 9.5px; }
+      .tab-nav {
+        order: 3; flex: 1 0 100%; justify-content: space-between;
+        border-top: 1px solid var(--border); margin: 2px -16px 0; padding: 0 8px;
+        gap: 0;
+      }
+      .tab-btn {
+        flex: 1 1 auto; text-align: center; padding: 11px 6px;
+        font-size: 11.5px; letter-spacing: 0.04em;
+      }
+      .lang-btn { padding: 7px 11px; font-size: 12px; }
     }
     @media (max-width: 700px) {
-      .wrap, .header-inner, .hero-content { padding-left: 16px; padding-right: 16px; }
-      .hero-dossier { grid-template-columns: repeat(2, 1fr); }
-      .day-strip, .food-grid, .shows-grid, .deals-grid, .check-grid { grid-template-columns: 1fr; }
-      .shows-band { padding: 22px 16px; }
-      .tab-panel { padding: 32px 0 56px; }
+      .wrap, .hero-content { padding-left: 16px; padding-right: 16px; }
+      .hero { min-height: 38vh; }
+      .hero-content { padding-top: 34px; padding-bottom: 22px; }
+      .kicker { font-size: 10px; letter-spacing: 0.13em; margin-bottom: 6px; }
+      .hero h1 { font-size: clamp(30px, 8.6vw, 42px); margin-bottom: 8px; }
+      .hero-lead { font-size: 13.8px; line-height: 1.5; margin-bottom: 16px; }
+      .hero-dossier { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; padding-top: 14px; }
+      .d-val { font-size: 16.5px; }
+
+      .tab-panel { padding: 24px 0 48px; }
+      .sec-head { gap: 8px; margin-bottom: 18px; }
+      .sec-head h2 { font-size: clamp(26px, 7vw, 34px); }
+      .sec-head p { font-size: 13.5px; }
+
+      /* Compact 2x2 Day Selector so all 4 days fit cleanly above the map */
+      .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+      .day-card-img { aspect-ratio: 16 / 9; }
+      .day-card-body { padding: 8px 10px 10px; }
+      .day-card-num { font-size: 9.5px; letter-spacing: 0.08em; }
+      .day-card-title { font-size: 15.5px; line-height: 1.2; }
+
+      /* Touch-friendly Map */
+      .pro-map-stage { height: 290px; }
+      .ed-pin { width: 32px; height: 32px; font-size: 12px; }
+      .ed-pin-label { font-size: 11px; padding: 4px 8px; max-width: 210px; overflow: hidden; text-overflow: ellipsis; }
+      .pro-map-foot { padding: 12px 14px; flex-direction: column; align-items: stretch; gap: 10px; }
+      .pro-map-foot .btn { width: 100%; min-height: 42px; }
+      .map-active-readout strong { font-size: 17px; }
+
+      /* Timeline Cards */
+      .stop-list { gap: 10px; }
+      .stop-item { padding: 14px 14px; }
+      .stop-item:hover, .stop-item.selected { transform: none; }
+      .stop-name { font-size: 20px; }
+      .stop-body, .stop-note { font-size: 13.2px; }
+      .stop-actions .btn, .show-foot .btn, .food-foot .btn { min-height: 38px; padding: 8px 13px; }
+
+      /* Food, Shows, Tickets, Checklist grids */
+      .food-grid, .shows-grid, .deals-grid, .check-grid { grid-template-columns: 1fr; gap: 14px; }
+      .food-hero-img { min-height: 200px; }
+      .food-hero-copy { padding: 20px 16px; gap: 10px; }
+      .food-hero-copy h3 { font-size: 26px; }
+      .food-card-body { padding: 16px; }
+      .food-title { font-size: 23px; }
+
+      .shows-band { padding: 22px 14px; }
+      .show-body { padding: 16px; }
+      .show-title { font-size: 22px; }
+
+      .verdict-banner { padding: 16px; }
+      .verdict-banner h3 { font-size: 22px; }
+      .deal-card { padding: 16px; }
+      .deal-top { flex-wrap: wrap; gap: 6px; }
+      .deal-title { font-size: 21px; }
+      .matrix-box { padding: 16px 14px; }
+
+      .progress-strip { padding: 12px 14px; gap: 10px; }
+      .check-card, .panel-box { padding: 16px 14px; }
+      .chk-row { padding: 11px 0; font-size: 13.5px; }
+      .chk-left input, .calc-row input[type="checkbox"] { width: 20px; height: 20px; margin-top: 1px; flex-shrink: 0; }
+      .calc-row { padding: 11px 0; font-size: 13.3px; }
+      .total-figure { font-size: 40px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+    @media (max-width: 370px) {
+      .tab-btn { font-size: 10.8px; padding: 10px 4px; }
+      .brand-sub { display: none; }
     }
   </style>
 </head>
@@ -507,7 +590,9 @@
 
       <div class="matrix-box">
         <h3 style="font-family:var(--serif);font-size:24px;margin-bottom:12px;" id="radarTitle"></h3>
-        <table class="ed-table" id="radarTable"></table>
+        <div class="table-scroll">
+          <table class="ed-table" id="radarTable"></table>
+        </div>
       </div>
     </div>
   </section>
@@ -543,7 +628,7 @@
 
       <div class="calc-layout">
         <div class="panel-box" id="calcControls"></div>
-        <div class="panel-box" style="position:sticky;top:76px;">
+        <div class="panel-box calc-summary">
           <div class="total-box">
             <div class="kicker" style="margin-bottom:4px;" id="estTotalLbl"></div>
             <div class="total-figure" id="calcTotal">$0</div>
@@ -957,11 +1042,13 @@
     function initProMap() {
       if (typeof maplibregl === 'undefined') return;
       try {
+        const isTouch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
         proMap = new maplibregl.Map({
           container: 'proLeafletMap',
           style: 'https://tiles.openfreemap.org/styles/liberty',
           center: [-73.92, 40.758],
           zoom: 11.2,
+          cooperativeGestures: isTouch,
           attributionControl: true
         });
         proMap.scrollZoom.disable();
