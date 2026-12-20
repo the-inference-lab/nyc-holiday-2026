@@ -173,8 +173,10 @@
 
     /* Refined Editorial Map Markers (MapLibre GL + OpenFreeMap — Zero API Key) */
     .ed-pin-wrap {
-      position: relative; cursor: pointer;
+      /* Preserve MapLibre's position: absolute; top: 0; left: 0; for exact GPS anchoring */
+      width: 28px; height: 28px; cursor: pointer;
       display: flex; align-items: center; justify-content: center;
+      overflow: visible;
     }
     .ed-pin {
       position: relative; width: 28px; height: 28px; border-radius: 50%;
@@ -409,7 +411,7 @@
 
       /* Touch-friendly Map */
       .pro-map-stage { height: 290px; }
-      .ed-pin { width: 32px; height: 32px; font-size: 12px; }
+      .ed-pin-wrap, .ed-pin { width: 32px; height: 32px; font-size: 12px; }
       .ed-pin-label { font-size: 11px; padding: 4px 8px; max-width: 210px; overflow: hidden; text-overflow: ellipsis; }
       .pro-map-foot { padding: 12px 14px; flex-direction: column; align-items: stretch; gap: 10px; }
       .pro-map-foot .btn { width: 100%; min-height: 42px; }
@@ -1070,7 +1072,7 @@
             if (stops.length) {
               const b = new maplibregl.LngLatBounds();
               stops.forEach(s => b.extend([s.lng, s.lat]));
-              proMap.fitBounds(b, { padding: 56, maxZoom: 13.2, duration: 0 });
+              proMap.fitBounds(b, { padding: { top: 64, bottom: 48, left: 56, right: 56 }, maxZoom: 13.2, duration: 0 });
             }
           }
         });
@@ -1123,7 +1125,7 @@
       updateRouteLine(dk);
 
       if (fit && stops.length) {
-        proMap.fitBounds(bounds, { padding: 56, maxZoom: 13.2, duration: 550 });
+        proMap.fitBounds(bounds, { padding: { top: 64, bottom: 48, left: 56, right: 56 }, maxZoom: 13.2, duration: 550 });
       }
       highlightStop(0, false);
     }
