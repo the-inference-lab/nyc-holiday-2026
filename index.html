@@ -755,26 +755,26 @@
     ];
 
     const DAY_DIRS = {
-      1: { en:'Open Day I Route in Google Maps ↗', zh:'在谷歌地图打开第一天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Haidilao+Hot+Pot,+Flushing,+NY&waypoints=New+World+Mall,+Flushing,+NY|Gantry+Plaza+State+Park,+Long+Island+City,+NY|84th+St+%26+12th+Ave,+Brooklyn,+NY&travelmode=driving' },
+      1: { en:'Open Day I Route in Google Maps ↗', zh:'在谷歌地图打开第一天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=25-73+College+Point+Blvd,+Flushing,+NY+11354&destination=Haidilao+Hot+Pot,+Flushing,+NY&waypoints=New+World+Mall,+Flushing,+NY|DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY|Gantry+Plaza+State+Park,+Long+Island+City,+NY|84th+St+%26+12th+Ave,+Brooklyn,+NY&travelmode=driving' },
       2: { en:'Open Day II Route in Google Maps ↗', zh:'在谷歌地图打开第二天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Jiang+Nan,+Flushing,+NY&waypoints=Ed+Koch+Queensboro+Bridge,+NY|The+Metropolitan+Museum+of+Art,+1000+5th+Ave,+New+York,+NY&travelmode=driving' },
       3: { en:'Open Day III Route in Google Maps ↗', zh:'在谷歌地图打开第三天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=CheLi,+Flushing,+NY&waypoints=Rockefeller+Center,+New+York,+NY|Bryant+Park,+New+York,+NY|Empire+State+Building,+20+W+34th+St,+New+York,+NY&travelmode=driving' },
-      4: { en:'Open Day IV Route → Lexington ↗', zh:'在谷歌地图打开第四天返程路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Lexington,+MA&waypoints=Asian+Jewels+Seafood+Restaurant,+Flushing,+NY|American+Dream,+East+Rutherford,+NJ|Governor+Mario+M.+Cuomo+Bridge,+NY&travelmode=driving' }
+      4: { en:'Open Day IV Route → Lexington ↗', zh:'在谷歌地图打开第四天返程路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Lexington,+MA&waypoints=Asian+Jewels+Seafood+Restaurant,+Flushing,+NY|25-73+College+Point+Blvd,+Flushing,+NY+11354|American+Dream,+East+Rutherford,+NJ|Governor+Mario+M.+Cuomo+Bridge,+NY&travelmode=driving' }
     };
 
     const DAYS_DATA = {
       1: [
-        { lat:40.7628, lng:-73.8765, time:'8:00 AM – 12:30 PM', tagType:'', isFood:false,
-          en:{ short:'DoubleTree LGA', addr:'104-04 Ditmars Blvd, East Elmhurst, NY', who:'All Seven', title:'Lexington, MA → DoubleTree by Hilton LGA', desc:'Drive ~215 mi via I-90 W → I-84 W → I-684 S → Hutchinson Pkwy → Whitestone Bridge (no commercial trucks). Halfway senior break at Rein’s Deli (Vernon, CT). Drop luggage & grab warm cookies!', note:'<strong>Outbound Route:</strong> Smooth scenic parkways; arrive around 12:30 PM.' },
-          zh:{ short:'逸林酒店', addr:'104-04 Ditmars Blvd, East Elmhurst, NY', who:'全家七人', title:'自驾出发：Lexington → 拉瓜迪亚希尔顿逸林酒店', desc:'全程约215英里，走 I-90 → I-84 → I-684 → Hutchinson 风景公路 → 白石大桥（禁大货车更舒适）。康州 Rein’s Deli 中途热汤歇脚，抵达寄存行李领招牌热曲奇！', note:'<strong>行程提示：</strong>预计中午12:30抵达皇后区酒店。' },
-          cta:[{ en:'Outbound Google Maps', zh:'去程谷歌导航', url:'https://www.google.com/maps/dir/?api=1&origin=Lexington,+MA&destination=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+104-04+Ditmars+Blvd,+East+Elmhurst,+NY+11369&waypoints=Rein%27s+New+York+Style+Deli,+Vernon,+CT&travelmode=driving', primary:false }]
+        { lat:40.7748, lng:-73.8465, time:'8:00 AM – 12:35 PM', tagType:'', isFood:false,
+          en:{ short:'My Pawtel (Dog Drop-Off)', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'All Seven + Dog', title:'Lexington, MA → My Pawtel Flushing (Dog Drop-Off)', desc:'Drive ~215 mi via I-90 W → I-84 W → I-684 S → Hutchinson Pkwy → Whitestone Bridge (no commercial trucks), with a halfway break at Rein’s Deli (Vernon, CT). My Pawtel sits just 4 min off the Whitestone Bridge exit—drop off your pup first so you avoid backtracking!', note:'<strong>My Pawtel:</strong> Open daily 7:30 AM – 8:00 PM · Call/Text (347) 953-6888 to confirm holiday drop-off & bring vaccination records + food.' },
+          zh:{ short:'My Pawtel 寄养送狗', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'全家七人 + 狗狗', title:'自驾出发：Lexington → 法拉盛 My Pawtel（狗狗寄养送达）', desc:'全程约215英里，走 I-90 → I-84 → I-684 → Hutchinson 风景公路 → 白石大桥（禁大货车），康州 Rein’s Deli 中途歇脚。下白石大桥仅4分钟即达 My Pawtel，顺路先送狗狗办理寄养，省去来回绕路！', note:'<strong>My Pawtel 信息：</strong>每日 7:30 AM – 8:00 PM · 电话/短信 (347) 953-6888 提前确认节假日入托时间，带好疫苗记录与狗粮。' },
+          cta:[{ en:'My Pawtel Website', zh:'My Pawtel 官网', url:'https://mypawtel.com/', primary:true }, { en:'Outbound Google Maps', zh:'去程谷歌导航', url:'https://www.google.com/maps/dir/?api=1&origin=Lexington,+MA&destination=25-73+College+Point+Blvd,+Flushing,+NY+11354&waypoints=Rein%27s+New+York+Style+Deli,+Vernon,+CT&travelmode=driving', primary:false }]
         },
-        { lat:40.7594, lng:-73.8292, time:'1:15 PM – 2:45 PM', tagType:'meal', isFood:true,
-          en:{ short:'Royal Queen Dim Sum', addr:'136-20 Roosevelt Ave, Flushing, NY', who:'Flushing Meal I', title:'Welcome Dim Sum · Royal Queen (or Nan Xiang XLB)', desc:'Just 10 min from the hotel. Park inside New World Mall Garage and take the elevator directly up to Royal Queen (3F) for grand lazy-Susan Cantonese dim sum, or grab soup dumplings nearby.', note:'<strong>Senior Comfort:</strong> Heated indoor garage directly connected by elevator.' },
-          zh:{ short:'法拉盛早茶', addr:'136-20 Roosevelt Ave, Flushing, NY', who:'法拉盛第一餐', title:'接风早午茶：君豪大酒楼 Royal Queen（或南翔小笼）', desc:'距酒店仅10分钟！停入新世界商城室内车库乘电梯直达3楼大圆桌早茶，或去附近品尝现蒸蟹粉小笼包。', note:'<strong>长辈舒适：</strong>车库直通电梯，全程温暖免吹寒风。' }
+        { lat:40.7594, lng:-73.8292, time:'12:45 PM – 2:15 PM', tagType:'meal', isFood:true,
+          en:{ short:'Royal Queen Dim Sum', addr:'136-20 Roosevelt Ave, Flushing, NY', who:'Flushing Meal I', title:'Welcome Dim Sum · Royal Queen (or Nan Xiang XLB)', desc:'Just 6 min south of My Pawtel! Park inside New World Mall Garage and take the elevator directly up to Royal Queen (3F) for grand lazy-Susan Cantonese dim sum while hotel rooms finish getting ready.', note:'<strong>Senior Comfort:</strong> Heated indoor garage directly connected by elevator.' },
+          zh:{ short:'法拉盛早茶', addr:'136-20 Roosevelt Ave, Flushing, NY', who:'法拉盛第一餐', title:'接风早午茶：君豪大酒楼 Royal Queen（或南翔小笼）', desc:'从 My Pawtel 往南仅6分钟！直接停入新世界商城室内车库乘电梯上3楼享用广式大圆桌早茶，正好衔接酒店下午办理入住。', note:'<strong>长辈舒适：</strong>车库直通电梯，全程温暖免吹寒风。' }
         },
-        { lat:40.7628, lng:-73.8765, time:'3:00 PM – 5:15 PM', tagType:'split', isFood:false,
-          en:{ short:'Hotel Rest / Split', addr:'DoubleTree LGA · Optional Tangram or NYBG', who:'Split · Seniors Rest', title:'Hotel Check-In & Afternoon Recharge', desc:'The three seniors unpack and rest after the 4-hour drive. Kids (10 & 13) + 1 adult can optionally visit Tangram Mall (claw arcade & boba) or NYBG Holiday Train Show (20 min north).', note:'<strong>Flexible Pace:</strong> Keeps everyone energized for Manhattan tomorrow.' },
-          zh:{ short:'酒店午休 / 分团', addr:'希尔顿逸林酒店 · 可选 Tangram 或植物园', who:'灵活分团 · 长辈休息', title:'办理入住与长辈舒心午休', desc:'四小时自驾后，三位长辈回房安顿休息；孩子们可跟大人去 Tangram 抓娃娃喝奶茶，或驱车20分钟去纽约植物园看圣诞火车展。', note:'<strong>轻松节奏：</strong>充分休整，为接下来两天曼哈顿蓄力。' }
+        { lat:40.7628, lng:-73.8765, time:'2:30 PM – 5:15 PM', tagType:'split', isFood:false,
+          en:{ short:'DoubleTree LGA Check-In', addr:'104-04 Ditmars Blvd, East Elmhurst, NY', who:'Split · Seniors Rest', title:'DoubleTree LGA Check-In & Afternoon Recharge', desc:'10 min west from Flushing. Grab warm DoubleTree cookies, drop luggage & settle in so the three seniors rest peacefully after the 4-hour drive. Kids (10 & 13) + 1 adult can optionally visit Tangram Mall (claw arcade & boba) or NYBG Holiday Train Show (20 min north).', note:'<strong>Flexible Pace:</strong> Keeps everyone energized for Manhattan tomorrow.' },
+          zh:{ short:'逸林酒店入住 / 分团', addr:'104-04 Ditmars Blvd, East Elmhurst, NY', who:'灵活分团 · 长辈休息', title:'希尔顿逸林酒店办理入住与长辈舒心午休', desc:'距法拉盛仅10分钟车程，领招牌热曲奇放行李，三位长辈回房安顿休息；孩子们可跟大人去 Tangram 抓娃娃喝奶茶，或去纽约植物园看圣诞火车展。', note:'<strong>轻松节奏：</strong>充分休整，为接下来两天曼哈顿蓄力。' }
         },
         { lat:40.7453, lng:-73.9589, time:'5:30 PM – 6:15 PM', tagType:'', isFood:false,
           en:{ short:'Gantry Plaza', addr:'4-09 47th Rd, Long Island City, NY', who:'All Seven', title:'Twilight Skyline · Gantry Plaza State Park', desc:'15 min from the hotel—flat 2-minute boardwalk walk overlooking glowing Empire State & Chrysler Building reflections across the East River, zero Manhattan traffic.', note:'<strong>Photo Op:</strong> Effortless 7-person skyline group portrait.' },
@@ -829,18 +829,23 @@
         }
       ],
       4: [
-        { lat:40.7597, lng:-73.8330, time:'8:30 AM – 9:45 AM', tagType:'meal', isFood:true,
-          en:{ short:'Asian Jewels Dim Sum', addr:'133-30 39th Ave, Flushing, NY', who:'Flushing Finale', title:'Checkout & Farewell Dim Sum · Asian Jewels', desc:'Check out of DoubleTree LGA with luggage loaded, enjoy farewell round-table dim sum at Asian Jewels + grab Fay Da Bakery buns for the road!', note:'<strong>Westbound Free:</strong> Crossing GW Bridge into New Jersey is $0 toll!' },
-          zh:{ short:'敦城告别早茶', addr:'133-30 39th Ave, Flushing, NY', who:'法拉盛告别早茶', title:'酒店退房 + 敦城海鲜酒家告别早茶', desc:'退房装好行李，享受最后一顿正宗广式早茶并买飞达蛋挞菠萝包当返程零食！', note:'<strong>过桥福利：</strong>西向过乔治华盛顿大桥进新泽西免费（$0）。' }
+        { lat:40.7597, lng:-73.8330, time:'8:15 AM – 9:30 AM', tagType:'meal', isFood:true,
+          en:{ short:'Asian Jewels Dim Sum', addr:'133-30 39th Ave, Flushing, NY', who:'Flushing Finale', title:'Checkout & Farewell Dim Sum · Asian Jewels', desc:'Check out of DoubleTree LGA with luggage loaded and enjoy farewell round-table dim sum at Asian Jewels first (while your dog stays cozy at My Pawtel!), plus grab Fay Da Bakery buns for the road.', note:'<strong>Smart Order:</strong> Eat dim sum first, then pick up your dog 6 min north before heading to NJ.' },
+          zh:{ short:'敦城告别早茶', addr:'133-30 39th Ave, Flushing, NY', who:'法拉盛告别早茶', title:'酒店退房 + 敦城海鲜酒家告别早茶', desc:'退房装好行李，趁狗狗还在 My Pawtel 舒心待着，先享用最后一顿广式早茶并买飞达蛋挞菠萝包当返程零食！', note:'<strong>贴心顺序：</strong>先吃完早茶再往北开6分钟接狗狗，避免狗狗在餐厅外等候。' }
         },
-        { lat:40.8085, lng:-74.0681, time:'10:30 AM – 3:15 PM', tagType:'split', isFood:false,
-          en:{ short:'American Dream Mall', addr:'1 American Dream Way, East Rutherford, NJ', who:'Split by Pace, Reunite for Wheel', title:'American Dream Mega-Mall (100% Open Dec 26)', desc:'Park Deck A/B ($5 flat covered garage protects luggage). Kids hit Nickelodeon Universe coasters or Big SNOW; seniors stroll SEA LIFE Aquarium & The Garden (free wheelchairs); all 7 reunite for the heated Dream Wheel & Asian Food Hall lunch!', note:'<strong>Best Deals:</strong> Buy online ahead, bundle SEA LIFE + Dream Wheel, & compare Tripster.' },
-          zh:{ short:'美国梦商场', addr:'1 American Dream Way, East Rutherford, NJ', who:'按节奏分头玩 · 摩天轮汇合', title:'新泽西美国梦超级商场（12月26日全馆开放）', desc:'停 Deck A/B 室内车库（全天$5，行李安全）。孩子畅玩尼克室内过山车或室内滑雪；长辈逛 SEA LIFE 海底隧道与花园瀑布（免费借轮椅）；全家七人汇合乘恒温摩天轮并在亚洲美食广场吃热午餐！', note:'<strong>省钱秘籍：</strong>提前网购更便宜，长辈买水族馆+摩天轮联票省15–20%。' },
+        { lat:40.7748, lng:-73.8465, time:'9:45 AM – 10:05 AM', tagType:'', isFood:false,
+          en:{ short:'My Pawtel (Dog Pick-Up)', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'Pick Up Pup!', title:'Morning Dog Pick-Up · My Pawtel (Flushing)', desc:'Just 6 min north of Asian Jewels and right beside the Whitestone Expy / I-95 ramp heading west to New Jersey. Pick up your dog and head across the FREE westbound George Washington Bridge ($0 toll!).', note:'<strong>My Pawtel:</strong> Open from 7:30 AM · (347) 953-6888 · Confirm morning pick-up checkout time ahead.' },
+          zh:{ short:'My Pawtel 接狗狗', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'接回毛孩子', title:'上午接狗狗回家 · 法拉盛 My Pawtel', desc:'距敦城仅6分钟车程，紧邻高速入口！接上狗狗后直接向西过免费乔治华盛顿大桥（西向$0过桥费）前往新泽西。', note:'<strong>My Pawtel：</strong>早上 7:30 开门 · (347) 953-6888 · 提前确认26日上午接狗结算时间。' },
+          cta:[{ en:'My Pawtel Website', zh:'My Pawtel 官网', url:'https://mypawtel.com/', primary:false }]
+        },
+        { lat:40.8085, lng:-74.0681, time:'10:45 AM – 3:15 PM', tagType:'split', isFood:false,
+          en:{ short:'American Dream Mall', addr:'1 American Dream Way, East Rutherford, NJ', who:'Pet-Friendly Concourses · Split', title:'American Dream Mega-Mall (100% Open Dec 26)', desc:'Park Deck A/B ($5 flat covered garage protects luggage). Kids hit Nickelodeon Universe coasters or Big SNOW; seniors stroll The Garden & warm concourses (free wheelchairs). All 7 can rotate for the heated Dream Wheel & lunch!', note:'<strong>Dog Policy Tip:</strong> Leashed dogs ARE welcome in American Dream’s common concourses (free dog strollers ≤20 lb at Security!), but NOT inside theme parks, Dream Wheel, SEA LIFE, or food courts—rotate watching your pup in the warm concourse atrium while others ride/eat.' },
+          zh:{ short:'美国梦商场', addr:'1 American Dream Way, East Rutherford, NJ', who:'公共区宠物友好 · 轮流陪伴', title:'新泽西美国梦超级商场（12月26日全馆开放）', desc:'停 Deck A/B 室内车库（全天$5，行李安全）。孩子畅玩尼克室内过山车或室内滑雪；长辈逛花园瀑布与温暖大厅（免费借轮椅）；全家可分批乘恒温摩天轮并在亚洲美食广场吃热午餐！', note:'<strong>带狗重要提示：</strong>牵绳狗狗可进入美国梦商场公共走廊（安保处可免费借20磅以下宠物推车！），但不可进入游乐园、摩天轮、水族馆及美食广场内——可由长辈或家人轮流在温暖中庭陪伴狗狗。' },
           cta:[{ en:'Official Tickets', zh:'美国梦官网', url:'https://www.americandream.com/', primary:true }, { en:'Tripster (-20%)', zh:'Tripster 折扣', url:'https://www.tripster.com/detail/american-dream', primary:false }]
         },
         { lat:41.0706, lng:-73.8810, time:'3:30 PM – 7:45 PM', tagType:'', isFood:false,
-          en:{ short:'Mario Cuomo Bridge Home', addr:'I-87 North → Lexington, MA (~220 mi)', who:'All Seven · Toll Hack', title:'Smooth Return: American Dream → Lexington, MA', desc:'Skip the $23.30 eastbound GW Bridge! Head north via Palisades Pkwy / I-87 over the Mario Cuomo Bridge (~$9) → I-287 E → I-684 N → I-84 E → I-90 E home by ~7:45 PM.', note:'<strong>Savings:</strong> Saves ~$14 per MA E-ZPass car and skips holiday bridge jams.' },
-          zh:{ short:'Cuomo 大桥返程', addr:'I-87 北上 → 麻省 Lexington（约220英里）', who:'全家七人 · 返程省钱', title:'顺路返程：美国梦 → Lexington（避开 GW 大桥）', desc:'走 Palisades 风景公路 / I-87 向北经 Mario Cuomo 大桥（仅约$9）→ I-287 → I-684 → I-84 → I-90，约晚7:45温馨到家！', note:'<strong>省钱省时：</strong>每车立省约$14且避开节后大桥拥堵。' },
+          en:{ short:'Mario Cuomo Bridge Home', addr:'I-87 North → Lexington, MA (~220 mi)', who:'All Seven + Dog', title:'Smooth Return: American Dream → Lexington, MA', desc:'Skip the $23.30 eastbound GW Bridge! Head north via Palisades Pkwy / I-87 over the Mario Cuomo Bridge (~$9) → I-287 E → I-684 N → I-84 E → I-90 E home by ~7:45 PM.', note:'<strong>Savings:</strong> Saves ~$14 per MA E-ZPass car and skips holiday bridge jams.' },
+          zh:{ short:'Cuomo 大桥返程', addr:'I-87 北上 → 麻省 Lexington（约220英里）', who:'全家七人 + 狗狗', title:'顺路返程：美国梦 → Lexington（避开 GW 大桥）', desc:'走 Palisades 风景公路 / I-87 向北经 Mario Cuomo 大桥（仅约$9）→ I-287 → I-684 → I-84 → I-90，约晚7:45温馨到家！', note:'<strong>省钱省时：</strong>每车立省约$14且避开节后大桥拥堵。' },
           cta:[{ en:'Return Google Maps', zh:'返程谷歌导航', url:'https://www.google.com/maps/dir/?api=1&origin=American+Dream,+1+American+Dream+Way,+East+Rutherford,+NJ+07073&destination=Lexington,+MA&waypoints=Governor+Mario+M.+Cuomo+Bridge,+NY&travelmode=driving', primary:false }]
         }
       ]
@@ -970,16 +975,18 @@
           { id:'c4', en:'SpotHero UES garage near E 81st–84th St for Dec 24', zh:'SpotHero 预订12/24上东区东81–84街室内车库', url:'https://spothero.com/search?kind=destination&id=48155', enL:'Parking ↗', zhL:'订车位 ↗' },
           { id:'c5', en:'The Met Museum Dec 24 tickets (2 Ad, 3 Sr, 13yo, 10yo Free)', zh:'大都会博物馆12/24门票（2成人、3长辈、13岁学生、10岁免费）', url:'https://www.metmuseum.org/plan-your-visit/admission-tickets', enL:'Met ↗', zhL:'购票 ↗' },
           { id:'c6', en:'Optional Show tickets (Rockettes / Wicked / Lion King / NYBG)', zh:'可选演出门票（无线电城圣诞秀 / 百老汇 / 植物园火车展）', url:'https://www.rockettes.com/', enL:'Shows ↗', zhL:'看演出 ↗' },
-          { id:'c7', en:'American Dream Dec 26 tickets (Official vs Tripster)', zh:'美国梦商场12/26门票（官网套票比价 Tripster）', url:'https://www.americandream.com/', enL:'Tickets ↗', zhL:'购票 ↗' }
+          { id:'c7', en:'American Dream Dec 26 tickets (Official vs Tripster)', zh:'美国梦商场12/26门票（官网套票比价 Tripster）', url:'https://www.americandream.com/', enL:'Tickets ↗', zhL:'购票 ↗' },
+          { id:'c8', en:'Confirm dog boarding at My Pawtel Flushing — Dec 23 drop-off & Dec 26 AM pick-up (347-953-6888)', zh:'确认法拉盛 My Pawtel 狗狗寄养 — 12/23 入托与 12/26 上午接狗（347-953-6888）', url:'https://mypawtel.com/', enL:'My Pawtel ↗', zhL:'官网 ↗' }
         ]
       },
       {
-        enTitle:'Senior Comfort, Kids & Car Kit', zhTitle:'长辈保暖、孩子与自驾准备',
+        enTitle:'Senior Comfort, Kids, Dog & Car Kit', zhTitle:'长辈保暖、孩子、狗狗与自驾准备',
         items:[
           { id:'s1', en:'Seniors: non-slip winter boots, 20+ HotHands warmers, meds + hot tea thermos', zh:'长辈装备：防滑保暖冬靴、20+副暖宝宝、常用药与热水保温杯' },
           { id:'s2', en:'Wheelchair note: Free manual wheelchairs at The Met (81st St) & American Dream', zh:'无障碍备忘：大都会（81街）与美国梦客服处均可免费借用轮椅' },
           { id:'k1', en:'Kids (10 & 13): tall thick skating socks, waterproof gloves, phone power banks', zh:'孩子装备：高筒厚滑冰袜、防水手套、充电宝（低温耗电快）' },
           { id:'k2', en:'Small cash ($20–$40) for Flushing bakeries, boba & New World Food Court', zh:'备少量现金（$20–$40）用于法拉盛饼屋、奶茶与美食广场' },
+          { id:'d1', en:'Dog kit for My Pawtel: vaccination records, food portions, leash, poop bags, water bowl & comfort blanket', zh:'狗狗寄养包：疫苗证明、足量狗粮、牵引绳、拾便袋、便携水碗与安抚小毯' },
           { id:'r1', en:'Mount MA EZDriveMA E-ZPass on windshield + install SpotHero & Google Maps', zh:'挡风玻璃装好麻省 E-ZPass，手机装好 SpotHero 与 Google Maps' },
           { id:'r2', en:'Check washer fluid, tires, ice scraper, car blankets & DoubleTree garage height', zh:'检查玻璃水、胎压、除雪铲、车内毛毯及逸林酒店车库限高' }
         ]

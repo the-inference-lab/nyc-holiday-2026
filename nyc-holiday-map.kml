@@ -29,7 +29,12 @@
     </Folder>
 
     <Folder>
-      <name>Day 1 · Wed Dec 23 (Arrival, Flushing &amp; Lights)</name>
+      <name>Day 1 · Wed Dec 23 (Arrival, Dog Drop-Off, Flushing &amp; Lights)</name>
+      <Placemark>
+        <name>🐾 My Pawtel Flushing (Dog Drop-Off Dec 23 / Pick-Up Dec 26 AM)</name>
+        <description>25-73 College Point Blvd, Flushing, NY 11354. Phone/Text: (347) 953-6888 | https://mypawtel.com/ — Daily 7:30 AM–8:00 PM. Right off Whitestone Bridge exit on arrival; pick up Dec 26 morning after farewell dim sum!</description>
+        <Point><coordinates>-73.8465,40.7748,0</coordinates></Point>
+      </Placemark>
       <Placemark>
         <name>🥟 New World Mall / Royal Queen (Flushing)</name>
         <description>136-20 Roosevelt Ave, Flushing, NY 11354. Welcome Dim Sum at Royal Queen (3F) — park inside indoor garage with elevator right up! Also Food Court in basement.</description>
@@ -101,15 +106,20 @@
     </Folder>
 
     <Folder>
-      <name>Day 4 · Sat Dec 26 (Farewell Dim Sum &amp; American Dream)</name>
+      <name>Day 4 · Sat Dec 26 (Farewell Dim Sum, Dog Pick-Up &amp; American Dream)</name>
       <Placemark>
         <name>🥟 Farewell Dim Sum: Asian Jewels (Flushing)</name>
-        <description>133-30 39th Ave, Flushing, NY 11354. Classic giant round tables &amp; early dim sum before heading to NJ!</description>
+        <description>133-30 39th Ave, Flushing, NY 11354. Classic giant round tables &amp; early dim sum before picking up your dog!</description>
         <Point><coordinates>-73.8330,40.7597,0</coordinates></Point>
       </Placemark>
       <Placemark>
+        <name>🐾 Morning Dog Pick-Up: My Pawtel (Flushing)</name>
+        <description>25-73 College Point Blvd, Flushing, NY 11354. 6 min north of Asian Jewels, right next to the highway heading west over the FREE westbound GW Bridge to NJ! Phone: (347) 953-6888.</description>
+        <Point><coordinates>-73.8465,40.7748,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
         <name>🎡 American Dream Mall (East Rutherford, NJ)</name>
-        <description>1 American Dream Way, East Rutherford, NJ 07073. 100% OPEN Dec 26 ($5 covered garage keeps luggage safe!). Nickelodeon Universe / Big SNOW for kids + Dream Wheel &amp; SEA LIFE for seniors. Tickets: https://www.americandream.com/</description>
+        <description>1 American Dream Way, East Rutherford, NJ 07073. 100% OPEN Dec 26 ($5 covered garage keeps luggage safe!). Leashed dogs are welcome in common concourses (free dog strollers &lt;=20 lb at Security), but not inside theme parks, Dream Wheel, SEA LIFE, or food courts. Tickets: https://www.americandream.com/</description>
         <Point><coordinates>-74.0681,40.8085,0</coordinates></Point>
       </Placemark>
     </Folder>

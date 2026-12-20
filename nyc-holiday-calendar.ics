@@ -15,21 +15,21 @@ DESCRIPTION:Book ASAP (4 days out):\n1. Rockefeller Rink (Dec 25 9:30 AM): https
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d1-drive@travel
-DTSTAMP:20261218T230000Z
+DTSTAMP:20261219T201000Z
 DTSTART;TZID=America/New_York:20261223T080000
-DTEND;TZID=America/New_York:20261223T123000
-SUMMARY:🚗 Drive: Lexington, MA → DoubleTree LGA (Stop: Rein's Deli CT)
-LOCATION:104-04 Ditmars Blvd, East Elmhurst, NY 11369
-DESCRIPTION:~215 mi (3.5-4.5 hrs) via I-90 W -> I-84 W -> I-684 S -> Hutchinson Pkwy -> Whitestone Bridge. Halfway senior break at Rein's Deli (Vernon, CT, I-84 Exit 65). Drop bags at DoubleTree & grab warm cookies!
+DTEND;TZID=America/New_York:20261223T123500
+SUMMARY:🐾 Drive: Lexington, MA → My Pawtel Flushing (Dog Drop-Off)
+LOCATION:25-73 College Point Blvd, Flushing, NY 11354
+DESCRIPTION:~215 mi via I-90 W -> I-84 W -> I-684 S -> Hutchinson Pkwy -> Whitestone Bridge. Halfway break at Rein's Deli (Vernon, CT). My Pawtel sits 4 min off the Whitestone Bridge exit — drop off your dog first (Open 7:30 AM-8:00 PM, 347-953-6888, https://mypawtel.com/)!
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d1-lunch@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261223T131500
-DTEND;TZID=America/New_York:20261223T144500
+DTSTAMP:20261219T201000Z
+DTSTART;TZID=America/New_York:20261223T124500
+DTEND;TZID=America/New_York:20261223T141500
 SUMMARY:🥟 Flushing Meal #1: Royal Queen Dim Sum / Soup Dumplings
 LOCATION:136-20 Roosevelt Ave, Flushing, NY 11354
-DESCRIPTION:Park inside New World Mall Garage -> elevator right up to Royal Queen (3F) for lazy-Susan dim sum, or Shanghai You Garden / Nan Xiang Xiao Long Bao.
+DESCRIPTION:6 min south of My Pawtel! Park inside New World Mall Garage -> elevator right up to Royal Queen (3F) for lazy-Susan dim sum, then head 10 min west to DoubleTree LGA for check-in & senior rest.
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d1-gantry@travel
@@ -132,21 +132,30 @@ DESCRIPTION:Michelin-listed Shanghainese (Longjing tea chicken, braised pork bel
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d4-dimsum@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261226T083000
-DTEND;TZID=America/New_York:20261226T094500
+DTSTAMP:20261219T201000Z
+DTSTART;TZID=America/New_York:20261226T081500
+DTEND;TZID=America/New_York:20261226T093000
 SUMMARY:🥟 Checkout + Farewell Flushing Dim Sum (Asian Jewels)
 LOCATION:133-30 39th Ave, Flushing, NY 11354
-DESCRIPTION:Checkout DoubleTree LGA with luggage packed, grab farewell dim sum + Fay Da bakery snacks for the road!
+DESCRIPTION:Checkout DoubleTree LGA with luggage packed, grab farewell dim sum + Fay Da bakery snacks before picking up your dog!
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d4-pawtel@travel
+DTSTAMP:20261219T201000Z
+DTSTART;TZID=America/New_York:20261226T094500
+DTEND;TZID=America/New_York:20261226T100500
+SUMMARY:🐾 Morning Dog Pick-Up: My Pawtel (Flushing)
+LOCATION:25-73 College Point Blvd, Flushing, NY 11354
+DESCRIPTION:6 min north of Asian Jewels and right next to the highway ramp heading west over the FREE westbound GW Bridge to NJ. Phone/Text: (347) 953-6888 | https://mypawtel.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d4-amdream@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261226T103000
+DTSTAMP:20261219T201000Z
+DTSTART;TZID=America/New_York:20261226T104500
 DTEND;TZID=America/New_York:20261226T151500
-SUMMARY:🎡 American Dream Mall (NJ) — Kids Coasters + Seniors Dream Wheel/SEA LIFE
+SUMMARY:🎡 American Dream Mall (NJ) — Kids Coasters + Pet-Friendly Concourses
 LOCATION:1 American Dream Way, East Rutherford, NJ 07073
-DESCRIPTION:Westbound GW Bridge into NJ is FREE! Park Deck A/B ($5 flat, keeps luggage safe). Kids: Nickelodeon Universe / Big SNOW; Seniors: SEA LIFE & The Garden; All 7: Heated Dream Wheel + Asian Food Hall / H Mart lunch.
+DESCRIPTION:Westbound GW Bridge into NJ is FREE! Park Deck A/B ($5 flat, keeps luggage safe). Leashed dogs ARE welcome in American Dream common concourses (free dog strollers <=20 lb at Security), but NOT inside theme parks, Dream Wheel, SEA LIFE, or food courts — rotate watching your pup in the warm concourse atrium while others ride/eat!
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d4-home@travel
