@@ -146,6 +146,25 @@
     .sec-head h2 { font-family: var(--serif); font-size: clamp(30px, 3.8vw, 44px); font-weight: 600; line-height: 1.08; }
     .sec-head p { max-width: 520px; font-size: 14px; color: var(--ink-muted); }
 
+    /* PLAN SWITCHER & WEATHER BADGE */
+    .plan-switch-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      background: var(--white); border: 1px solid var(--border); border-left: 3px solid var(--brass);
+      border-radius: var(--radius); padding: 12px 16px; margin-bottom: 18px;
+    }
+    .plan-pills {
+      display: inline-flex; background: var(--paper-warm); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 3px; gap: 3px; flex-wrap: wrap;
+    }
+    .plan-pill {
+      border: 0; background: transparent; color: var(--ink-muted);
+      padding: 8px 14px; font-family: var(--sans); font-size: 12px; font-weight: 700;
+      letter-spacing: 0.03em; border-radius: 3px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .plan-pill.active { background: var(--pine); color: #faf8f4; box-shadow: 0 2px 8px rgba(18,35,32,0.18); }
+    .plan-note { font-size: 12.8px; color: var(--ink-muted); flex: 1; min-width: 220px; }
+    .plan-note strong { color: var(--ink); }
+
     /* DAY PHOTO SELECTOR */
     .day-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 24px; }
     .day-card {
@@ -160,6 +179,12 @@
     .day-card-body { padding: 11px 13px 13px; }
     .day-card-num { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); }
     .day-card-title { font-family: var(--serif); font-size: 19px; font-weight: 600; line-height: 1.18; margin-top: 2px; }
+    .day-card-wx {
+      display: inline-block; margin-top: 6px; padding: 2px 7px; border-radius: 2px;
+      font-size: 11px; font-weight: 600; background: var(--paper-warm); color: var(--ink-muted);
+    }
+    .day-card-wx.wx-rain { background: var(--holly-soft); color: var(--holly); }
+    .day-card-wx.wx-clear { background: var(--forest-soft); color: var(--forest); }
 
     /* CLEAN PRO MAP + ITINERARY SPLIT */
     .itinerary-split { display: grid; grid-template-columns: 1fr 1.05fr; gap: 24px; align-items: start; }
@@ -402,12 +427,17 @@
       .sec-head h2 { font-size: clamp(26px, 7vw, 34px); }
       .sec-head p { font-size: 13.5px; }
 
-      /* Compact 2x2 Day Selector so all 4 days fit cleanly above the map */
+      /* Plan Switcher + Compact 2x2 Day Selector so all 4 days fit cleanly above the map */
+      .plan-switch-bar { padding: 11px 12px; gap: 10px; margin-bottom: 14px; }
+      .plan-pills { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+      .plan-pill { padding: 9px 8px; font-size: 11.5px; text-align: center; }
+      .plan-note { font-size: 12.2px; min-width: 0; }
       .day-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
       .day-card-img { aspect-ratio: 16 / 9; }
       .day-card-body { padding: 8px 10px 10px; }
       .day-card-num { font-size: 9.5px; letter-spacing: 0.08em; }
       .day-card-title { font-size: 15.5px; line-height: 1.2; }
+      .day-card-wx { font-size: 10px; padding: 2px 6px; margin-top: 4px; }
 
       /* Touch-friendly Map */
       .pro-map-stage { height: 290px; }
@@ -501,6 +531,15 @@
           <h2 id="itinHeading"></h2>
         </div>
         <p id="itinSub"></p>
+      </div>
+
+      <!-- Plan Switcher: Weather-Smart Plan (Default) vs Classic Original Plan -->
+      <div class="plan-switch-bar">
+        <div class="plan-pills" role="group" aria-label="Itinerary plan version">
+          <button class="plan-pill active" id="planWeatherBtn" data-plan="weather"></button>
+          <button class="plan-pill" id="planClassicBtn" data-plan="classic"></button>
+        </div>
+        <div class="plan-note" id="planNote"></div>
       </div>
 
       <!-- 4-Day Photo Selector (Day 4 uses the REAL American Dream Mall photo!) -->
@@ -664,6 +703,7 @@
 
     let lang = 'en';
     let currentTab = 'itinerary';
+    let planMode = 'weather';
     let currentDay = '1';
     let activeStopIdx = 0;
     let vehicleCount = 1;
@@ -685,6 +725,10 @@
         ],
         itinKicker: 'Four-Day Schedule & Interactive Route Map', itinHeading: 'Daily Itinerary',
         itinSub: 'Hover over or click any stop in the schedule to highlight its exact location along the day’s route on the map.',
+        planWeatherBtn: 'Weather-Smart Plan (Recommended)',
+        planClassicBtn: 'Classic Original Plan',
+        planNoteWeather: '<strong>Dec 23–26 Forecast Built In:</strong> Heavy rain &amp; 25 mph gusts on Dec 24 (67°F) → 100% indoor museums/shows; outdoor 5th Ave, Gantry skyline &amp; SUMMIT sunset shifted to clear, dry Dec 25 (47°F) &amp; sunny Dec 26 (50°F).',
+        planNoteClassic: '<strong>Classic Original Sequence:</strong> Includes Gantry Plaza &amp; Dyker Heights on Dec 23 and Central Park pedicabs + 5th Ave windows on Dec 24 (best if skies stay dry).',
         viewFoodLink: 'See Dish Photos & Reserve →',
         foodKicker: 'Ten Minutes From DoubleTree LGA', foodHeading: 'Flushing Chinese Dining Guide',
         foodSub: 'Every restaurant below is vetted for a three-generation party of seven—round lazy-Susan tables, heated indoor elevator garages, and full holiday service.',
@@ -723,6 +767,10 @@
         ],
         itinKicker: '四日精编行程与路线地图', itinHeading: '每日行程',
         itinSub: '鼠标悬停或点击右侧任意行程站点，左侧地图立即高亮显示对应位置与当日路线。',
+        planWeatherBtn: '天气优化方案（推荐）',
+        planClassicBtn: '经典原版方案',
+        planNoteWeather: '<strong>已结合 12/23–26 实况天气：</strong>12/24 平安夜大雨大风（67°F）改为全室内行程；第五大道橱窗、长岛市夜景与 SUMMIT 日落全部移至干爽晴朗的 12/25（47°F）与 12/26（50°F）。',
+        planNoteClassic: '<strong>经典原版顺序：</strong>保留 12/23 滨水夜景/灯海与 12/24 中央公园三轮车和第五大道步行（适合天气放晴时参考）。',
         viewFoodLink: '前往「美食」页看菜品与订位 →',
         foodKicker: '距酒店仅十分钟车程', foodHeading: '法拉盛中餐美食指南',
         foodSub: '严选适合三代七人聚餐的大圆桌转盘餐厅、室内电梯车库，平安夜与圣诞节照常营业，附招牌菜实拍与预订链接。',
@@ -750,11 +798,116 @@
     };
 
     const DAY_CARDS = [
-      { id:'1', photo:'flushing', enNum:'Day I · Dec 23', zhNum:'第一天 · 12月23日', enTitle:'Arrival & Evening Lights', zhTitle:'抵达、法拉盛与夜景' },
-      { id:'2', photo:'met', enNum:'Day II · Dec 24', zhNum:'第二天 · 12月24日', enTitle:'The Met & Fifth Avenue', zhTitle:'大都会博物馆与第五大道' },
-      { id:'3', photo:'esb', enNum:'Day III · Dec 25', zhNum:'第三天 · 12月25日', enTitle:'Rockefeller & SUMMIT Sunset', zhTitle:'洛克菲勒与 SUMMIT 日落' },
-      { id:'4', photo:'wheel', enNum:'Day IV · Dec 26', zhNum:'第四天 · 12月26日', enTitle:'American Dream & Home', zhTitle:'美国梦商场与顺路返程' }
+      { id:'1', photo:'flushing', enNum:'Day I · Dec 23', zhNum:'第一天 · 12月23日', enTitle:'Arrival & Evening Lights', zhTitle:'抵达、法拉盛与夜景', enTitleWx:'Arrival & Cozy Flushing', zhTitleWx:'抵达、寄养与暖心火锅', wxClass:'wx-rain', enWx:'🌧 64°/55°F · PM Rain', zhWx:'🌧 64°/55°F · 傍晚有雨' },
+      { id:'2', photo:'met', enNum:'Day II · Dec 24', zhNum:'第二天 · 12月24日', enTitle:'The Met & Fifth Avenue', zhTitle:'大都会博物馆与第五大道', enTitleWx:'100% Indoor Museums & Eve', zhTitleWx:'全室内博物馆与平安夜宴', wxClass:'wx-rain', enWx:'⛈ 67°/44°F · Heavy Rain', zhWx:'⛈ 67°/44°F · 大雨大风' },
+      { id:'3', photo:'esb', enNum:'Day III · Dec 25', zhNum:'第三天 · 12月25日', enTitle:'Rockefeller & SUMMIT Sunset', zhTitle:'洛克菲勒与 SUMMIT 日落', enTitleWx:'Dry 5th Ave, Rink & SUMMIT', zhTitleWx:'放晴！滑冰、5大道与日落', wxClass:'wx-clear', enWx:'⛅ 47°/36°F · Clearing & Dry', zhWx:'⛅ 47°/36°F · 转晴干爽' },
+      { id:'4', photo:'wheel', enNum:'Day IV · Dec 26', zhNum:'第四天 · 12月26日', enTitle:'American Dream & Home', zhTitle:'美国梦商场与顺路返程', enTitleWx:'Sunny Park, Mall & Home', zhTitleWx:'晴朗遛狗、美国梦与返程', wxClass:'wx-clear', enWx:'☀️ 50°/37°F · Sunny & Mild', zhWx:'☀️ 50°/37°F · 晴朗舒适' }
     ];
+
+    const WEATHER_DAY_DIRS = {
+      1: { en:'Open Weather-Smart Day I Route ↗', zh:'在谷歌地图打开第一天防雨路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=25-73+College+Point+Blvd,+Flushing,+NY+11354&destination=Haidilao+Hot+Pot,+Flushing,+NY&waypoints=New+World+Mall,+Flushing,+NY|DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&travelmode=driving' },
+      2: { en:'Open Weather-Smart Day II Route ↗', zh:'在谷歌地图打开第二天全室内路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Jiang+Nan,+Flushing,+NY&waypoints=Ed+Koch+Queensboro+Bridge,+NY|The+Metropolitan+Museum+of+Art,+1000+5th+Ave,+New+York,+NY|American+Museum+of+Natural+History,+200+Central+Park+West,+New+York,+NY&travelmode=driving' },
+      3: { en:'Open Weather-Smart Day III Route ↗', zh:'在谷歌地图打开第三天晴日路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=CheLi,+Flushing,+NY&waypoints=Rockefeller+Center,+New+York,+NY|St.+Patrick%27s+Cathedral,+New+York,+NY|Bryant+Park,+New+York,+NY|SUMMIT+One+Vanderbilt,+45+E+42nd+St,+New+York,+NY|Gantry+Plaza+State+Park,+Long+Island+City,+NY&travelmode=driving' },
+      4: { en:'Open Weather-Smart Day IV → Home ↗', zh:'在谷歌地图打开第四天晴日返程 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Lexington,+MA&waypoints=Asian+Jewels+Seafood+Restaurant,+Flushing,+NY|25-73+College+Point+Blvd,+Flushing,+NY+11354|Unisphere,+Flushing+Meadows+Corona+Park,+Queens,+NY|American+Dream,+East+Rutherford,+NJ|Governor+Mario+M.+Cuomo+Bridge,+NY&travelmode=driving' }
+    };
+
+    const WEATHER_DAYS_DATA = {
+      1: [
+        { lat:40.7748, lng:-73.8465, time:'8:00 AM – 12:35 PM', tagType:'', isFood:false,
+          en:{ short:'My Pawtel (Dog Drop-Off)', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'Dry AM Drive · 64°F', title:'Lexington, MA → My Pawtel Flushing (Beat the PM Rain!)', desc:'Good news: the morning drive from MA is mild (~56°F) and mostly dry—no snow or ice! Take I-90 → I-84 → I-684 → Hutchinson Pkwy → Whitestone Bridge (break at Rein’s Deli, CT). Drop your pup at My Pawtel just 4 min off the bridge before afternoon rain develops.', note:'<strong>My Pawtel:</strong> Open 7:30 AM – 8:00 PM · (347) 953-6888 · Pack an extra dog towel in the car.' },
+          zh:{ short:'My Pawtel 寄养送狗', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'上午干爽自驾 · 64°F', title:'自驾出发：Lexington → 法拉盛 My Pawtel（趁雨前送狗）', desc:'好消息：上午从麻省出发一路温和无冰雪（约56°F）！经白石大桥下高速仅4分钟即达 My Pawtel，赶在傍晚降雨前轻松办好狗狗寄养，零绕路！', note:'<strong>My Pawtel：</strong>7:30 AM – 8:00 PM · (347) 953-6888 · 车内备条宠物擦身毛巾。' },
+          cta:[{ en:'My Pawtel Website', zh:'My Pawtel 官网', url:'https://mypawtel.com/', primary:true }, { en:'Outbound Google Maps', zh:'去程谷歌导航', url:'https://www.google.com/maps/dir/?api=1&origin=Lexington,+MA&destination=25-73+College+Point+Blvd,+Flushing,+NY+11354&waypoints=Rein%27s+New+York+Style+Deli,+Vernon,+CT&travelmode=driving', primary:false }]
+        },
+        { lat:40.7594, lng:-73.8292, time:'12:45 PM – 2:15 PM', tagType:'meal', isFood:true,
+          en:{ short:'Royal Queen Dim Sum', addr:'136-20 Roosevelt Ave, Flushing, NY', who:'Flushing Meal I · Indoors', title:'Welcome Dim Sum · Royal Queen (Indoor Garage)', desc:'6 min south of My Pawtel. Pull straight into New World Mall’s covered garage and ride the elevator to 3F for grand Cantonese dim sum while rooms finish getting ready.', note:'<strong>Weather Win:</strong> Zero rain exposure from car to table.' },
+          zh:{ short:'法拉盛早茶', addr:'136-20 Roosevelt Ave, Flushing, NY', who:'法拉盛第一餐 · 全室内', title:'接风早午茶：君豪大酒楼 Royal Queen（室内车库直达）', desc:'从 My Pawtel 往南6分钟，直接停入新世界室内车库乘电梯直达3楼吃广式早茶，全程免淋雨。', note:'<strong>防雨优势：</strong>车库电梯直通餐厅，长辈极舒适。' }
+        },
+        { lat:40.7628, lng:-73.8765, time:'2:30 PM – 5:30 PM', tagType:'split', isFood:false,
+          en:{ short:'DoubleTree LGA Check-In', addr:'104-04 Ditmars Blvd, East Elmhurst, NY', who:'Seniors Rest Indoors', title:'DoubleTree LGA Check-In & Rain-Safe Recharge', desc:'As steady rain & breeze move in late afternoon, the 3 seniors unpack and rest dry at DoubleTree LGA with warm cookies. (Gantry Plaza outdoor boardwalk is moved to clear Christmas night!)', note:'<strong>Smart Swap:</strong> Avoids cloudy, rainy East River waterfront views tonight.' },
+          zh:{ short:'逸林酒店入住休息', addr:'104-04 Ditmars Blvd, East Elmhurst, NY', who:'长辈室内安顿', title:'希尔顿逸林酒店办理入住与避雨午休', desc:'傍晚降雨起风时，三位长辈在酒店喝热茶领招牌曲奇舒心休息。（长岛市滨水夜景已顺延至干爽晴朗的圣诞夜！）', note:'<strong>天气优化：</strong>避开傍晚低云细雨，把最美夜景留给晴天。' }
+        },
+        { lat:40.7599, lng:-73.8331, time:'5:45 PM – 7:30 PM', tagType:'split', isFood:false,
+          en:{ short:'Tangram Mall / Split', addr:'133-33 39th Ave, Flushing, NY', who:'100% Indoors · Optional Broadway', title:'Indoor Tangram Mall (or Car-Only Dyker Lights / Broadway)', desc:'Park once inside Tangram’s heated garage for claw-machine arcade, boba & indoor browsing—OR take a warm stay-in-the-car cruise through Dyker Heights lights, or drop seniors dry while adults + kids catch a 7 PM indoor Broadway show!', note:'<strong>Zero Soaked Shoes:</strong> Keeps everyone dry and relaxed on Arrival Night.' },
+          zh:{ short:'Tangram 室内漫步 / 分团', addr:'133-33 39th Ave, Flushing, NY', who:'全室内 · 可选百老汇', title:'Tangram 暖气商场逛街抓娃娃（或车游灯海 / 百老汇）', desc:'一次停入 Tangram 室内车库，孩子们抓娃娃喝奶茶，长辈舒心逛室内商场；或开暖气车不下车慢游戴克高地，亦可大人带娃看晚7点百老汇室内演出！', note:'<strong>干爽惬意：</strong>抵达第一晚完全不淋雨。' }
+        },
+        { lat:40.7599, lng:-73.8331, time:'7:45 PM', tagType:'meal', isFood:true,
+          en:{ short:'Haidilao Hot Pot', addr:'133-33 39th Ave, Flushing, NY', who:'Flushing Meal II · Rain-Night Cozy', title:'Warm Rain-Night Dinner · Haidilao Hot Pot (Tangram)', desc:'Nothing beats steaming tomato & herbal bone-broth hot pot on a rainy December evening—plus the live Kung Fu Noodle dance for ages 10 & 13 right inside Tangram.', note:'<strong>Reservations:</strong> (917) 231-8888 — see Food tab for dishes & booking.' },
+          zh:{ short:'法拉盛海底捞', addr:'133-33 39th Ave, Flushing, NY', who:'法拉盛第二餐 · 雨夜火锅', title:'雨夜暖心火锅：海底捞（Tangram 店）', desc:'雨夜最治愈的番茄与菌汤滋补火锅，搭配两个孩子最爱的现场甩面表演，就在 Tangram 同一栋室内车库！', note:'<strong>订位方式：</strong>(917) 231-8888，详见「美食」页。' }
+        }
+      ],
+      2: [
+        { lat:40.7794, lng:-73.9631, time:'9:45 AM – 2:15 PM', tagType:'', isFood:false,
+          en:{ short:'The Met Museum (Extended)', addr:'1000 Fifth Ave (Covered drop-off: 81st St)', who:'100% Indoors · 67°F Heavy Rain', title:'The Metropolitan Museum of Art + Indoor Lunch', desc:'Heavy rain & 25 mph gusts make The Met the #1 place in NYC today! Cross FREE Queensboro Bridge (Upper → E 62nd St), drop seniors right under cover at step-free 81st St (free wheelchairs), and linger an extra hour with relaxed indoor lunch at The Eatery or American Wing Café.', note:'<strong>Weather Win:</strong> $143 for all 7 (10yo FREE) · Open pedicabs & windy 5th Ave walking moved to dry Dec 25!' },
+          zh:{ short:'大都会博物馆（深度防雨）', addr:'1000 Fifth Ave（81街遮雨无障碍口）', who:'全室内防雨 · 67°F 大雨', title:'大都会艺术博物馆深度游 + 馆内温暖午餐', desc:'平安夜大雨大风最适合逛大都会！走免费皇后区大桥省$33，在81街遮雨口送长辈下车借免费轮椅，从容多逛1小时并在馆内美式庭院咖啡厅吃热午餐。', note:'<strong>天气优化：</strong>全家仅$143；原定露天三轮车与第五大道步行已移至干爽的圣诞节！' },
+          cta:[{ en:'Official Met Tickets', zh:'大都会官网购票', url:'https://www.metmuseum.org/plan-your-visit/admission-tickets', primary:true }, { en:'SpotHero UES', zh:'上东区室内车库', url:'https://spothero.com/search?kind=destination&id=48155', primary:false }]
+        },
+        { lat:40.7813, lng:-73.9740, time:'2:30 PM – 5:15 PM', tagType:'split', isFood:false,
+          en:{ short:'Natural History Museum / Show', addr:'200 Central Park West (8 min from Met)', who:'100% Indoors · Rain-Proof Swap', title:'Natural History Museum (or Christmas Eve Matinee Show)', desc:'Skip soaked open pedicabs! Drive 8 min across Central Park to the American Museum of Natural History (dinosaurs, Giant Blue Whale, Gilder Center & wheelchairs)—OR drop seniors dry at DoubleTree LGA while adults + kids catch an indoor Christmas Eve matinee (<em>Rockettes</em> / <em>Lion King</em> / <em>Aladdin</em>)!', note:'<strong>Rain-Proof Comfort:</strong> Everyone stays 100% dry through the peak afternoon storm.' },
+          zh:{ short:'自然历史博物馆 / 午场演出', addr:'200 Central Park West（距大都会8分钟）', who:'全室内 · 雨天优选替换', title:'美国自然历史博物馆（或平安夜室内午场大秀）', desc:'跳过雨中露天三轮车！横穿中央公园8分钟即达自然历史博物馆（霸王龙、巨型蓝鲸、Gilder新馆、轮椅齐全）；或送长辈回酒店休息，大人带娃看圣诞秀/百老汇午场！', note:'<strong>全程无雨：</strong>完美避开平安夜午后最强降雨与25mph阵风。' },
+          cta:[{ en:'AMNH Tickets', zh:'自然博物馆官网', url:'https://www.amnh.org/plan-your-visit', primary:true }, { en:'Rockettes / Shows', zh:'无线电城圣诞秀', url:'https://www.rockettes.com/', primary:false }]
+        },
+        { lat:40.7595, lng:-73.8323, time:'6:30 PM – 8:30 PM', tagType:'meal', isFood:true,
+          en:{ short:'Jiang Nan Flushing', addr:'133-42 39th Ave, Flushing, NY', who:'Flushing Meal III · Warm Banquet', title:'Christmas Eve Peking Duck Banquet · Jiang Nan', desc:'Return across the Queensboro Bridge to Flushing for Michelin-recommended Jiang Nan—crisp carved Peking duck, grilled whole fish & crab soup dumplings inside a warm dining room.', note:'<strong>Book Today:</strong> (718) 353-8855 or Resy — see Food tab for photos & link.' },
+          zh:{ short:'法拉盛江南烤鸭', addr:'133-42 39th Ave, Flushing, NY', who:'法拉盛第三餐 · 平安夜宴', title:'平安夜团圆宴：米其林推荐“江南”北京烤鸭', desc:'返程回到法拉盛，温暖大圆桌享用招牌片皮北京烤鸭、烤全鱼与蟹粉小笼包，窗外雨夜、室内团圆！', note:'<strong>立即订位：</strong>(718) 353-8855 或 Resy，详见「美食」页。' }
+        }
+      ],
+      3: [
+        { lat:40.7587, lng:-73.9784, time:'10:00 AM – 11:45 AM', tagType:'', isFood:false,
+          en:{ short:'Rockefeller Rink', addr:'45 Rockefeller Plaza, New York, NY', who:'Clearing & Crisp · 47°F', title:'Rockefeller Christmas Tree & Morning Ice Skating', desc:'Shifted slightly to 10:00–11:30 AM so any leftover early-morning front showers clear out first! Enjoy crisp, dry 47°F skating while seniors watch warmly from 30 Rock Concourse. NYC street parking meters are FREE Christmas Day!', note:'<strong>Dry Prime Day:</strong> Cold front clears the skies—wear warm coats, hats & gloves today!' },
+          zh:{ short:'洛克菲勒滑冰场', addr:'45 Rockefeller Plaza, New York, NY', who:'雨过天晴 · 47°F', title:'洛克菲勒圣诞树与早场冰上滑冰（微调至10点）', desc:'顺延至10:00–11:30场次，等清晨残余阵雨彻底移出海面后干爽上冰！三位长辈在暖气充足的30 Rock室内大堂观景，圣诞节纽约路边咪表免费！', note:'<strong>降温提示：</strong>冷锋过境气温骤降20°F，今日务必穿暖外套戴手套帽子！' },
+          cta:[{ en:'Official Rink Booking', zh:'滑冰场官方预订', url:'https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/', primary:true }]
+        },
+        { lat:40.7585, lng:-73.9760, time:'11:45 AM – 1:15 PM', tagType:'', isFood:false,
+          en:{ short:'5th Ave & St. Patrick’s', addr:'Fifth Ave & 50th St, New York, NY', who:'Moved From Rainy Dec 24!', title:'Fifth Avenue Holiday Windows, St. Patrick’s & Saks', desc:'Moved here from rainy Christmas Eve—just steps from Rockefeller! Stroll dry under bright skies past Saks, Cartier, Bergdorf holiday windows & step inside magnificent St. Patrick’s Cathedral.', note:'<strong>Zero Extra Driving:</strong> Right across the street from the Rockefeller Tree.' },
+          zh:{ short:'第五大道与圣帕特里克', addr:'第五大道与50街交口', who:'从雨天24日顺延至此！', title:'第五大道圣诞橱窗、圣帕特里克大教堂与萨克斯百货', desc:'从昨天大雨顺延到今天晴朗圣诞节！就在洛克菲勒正对面，干爽漫步打卡卡地亚蝴蝶结、萨克斯与百年教堂，无需多开车。', note:'<strong>无缝步行：</strong>紧邻圣诞树，平路好走。' }
+        },
+        { lat:40.7536, lng:-73.9832, time:'1:15 PM – 3:30 PM', tagType:'split', isFood:false,
+          en:{ short:'Bryant Park & Grand Central', addr:'42nd St & 6th Ave, New York, NY', who:'Dry Holiday Market', title:'Bryant Park Winter Village & Grand Central Whispering Gallery', desc:'Warm lunch at Bryant Park Lodge & open-air Holiday Shops (open 12–5 PM Dec 25—now dry!), then stroll 2 blocks east to test Grand Central’s Whispering Gallery right beside SUMMIT!', note:'<strong>Direct Access:</strong> Grand Central connects indoors straight to SUMMIT One Vanderbilt.' },
+          zh:{ short:'布莱恩特公园与中央车站', addr:'42街与第六大道交口', who:'晴朗圣诞市集', title:'布莱恩特公园圣诞市集与中央车站回音廊', desc:'在布莱恩特公园暖气木屋午餐并干爽逛露天圣诞市集（12–17点开放），向东步行2街区即达中央车站回音廊，直通 SUMMIT！', note:'<strong>室内直连：</strong>中央车站地下大厅无缝衔接 SUMMIT 入口。' }
+        },
+        { lat:40.7530, lng:-73.9786, time:'3:45 PM – 5:30 PM', tagType:'', isFood:false,
+          en:{ short:'SUMMIT One Vanderbilt', addr:'45 E 42nd St (Grand Central), New York, NY', who:'Crystal-Clear 4:33 PM Sunset!', title:'SUMMIT One Vanderbilt — Post-Front Clear Sunset & Night', desc:'Jackpot timing: clearing skies behind the cold front give razor-sharp sunset & night views looking directly AT the glowing Empire State & Chrysler Buildings! Three heated glass sky floors (91–93F), mirrored infinity rooms, floating silver balloons & wheelchair access.', note:'<strong>Save $140 + Dress Tip:</strong> Book standard SUMMIT Experience (skip +$20 Ascent). Wear pants/shorts & flat shoes!' },
+          zh:{ short:'SUMMIT 云端观景台', addr:'45 E 42nd St（中央车站旁）', who:'雨后初晴 · 16:33 绝美日落！', title:'SUMMIT One Vanderbilt 云端观景台：雨后澄澈日落夜景', desc:'冷锋过境天空极度通透！15:45入场直面帝国大厦与克莱斯勒大厦璀璨圣诞夜景，91–93层三层全暖气玻璃高空展厅、镜面迷宫与悬浮银球，长辈无障碍直达！', note:'<strong>省$140 + 穿搭：</strong>买标准票即可（省去每人+$20 Ascent）；穿长裤和平底鞋！' },
+          cta:[{ en:'Official SUMMIT Tickets', zh:'SUMMIT 官网购票', url:'https://summitov.com/', primary:true }]
+        },
+        { lat:40.7453, lng:-73.9589, time:'6:00 PM – 6:30 PM', tagType:'', isFood:false,
+          en:{ short:'Gantry Plaza (Clear Night)', addr:'4-09 47th Rd, Long Island City, NY', who:'Moved From Rainy Dec 23!', title:'Clear-Sky Skyline Portrait · Gantry Plaza State Park', desc:'Moved from rainy Arrival Night to tonight’s crisp, crystal-clear Christmas sky! Quick 10-min Queens detour for a flat 2-minute boardwalk family photo facing Midtown’s glowing skyline.', note:'<strong>Optional 20-Min Stop:</strong> Skip straight to CheLi if everyone is ready for dinner.' },
+          zh:{ short:'长岛市晴朗夜景', addr:'4-09 47th Rd, Long Island City, NY', who:'从雨夜23日顺延至此！', title:'澄澈夜空全家福：长岛市 Gantry Plaza 滨水公园', desc:'从前晚雨夜移至今天通透晴朗的圣诞夜！回皇后区顺路绕行10分钟，平坦步道2分钟直面曼哈顿璀璨倒影拍全家福。', note:'<strong>灵活停靠：</strong>若大家饿了也可直接去浙里用餐。' }
+        },
+        { lat:40.7606, lng:-73.8300, time:'7:00 PM – 9:00 PM', tagType:'meal', isFood:true,
+          en:{ short:'CheLi Flushing', addr:'136-20 38th Ave, Flushing, NY', who:'Flushing Meal IV · Optional Wicked', title:'Christmas Night Feast · CheLi (+ Optional 7 PM Wicked)', desc:'Michelin-listed Shanghainese at CheLi (Dongpo pork belly, Longjing tea chicken) + warm taro balls at Meet Fresh—or seniors rest early while adults + kids catch <em>Wicked</em>’s Christmas Night Broadway show!', note:'<strong>Book Today:</strong> Reserve CheLi on Resy — see Food tab for dish photos.' },
+          zh:{ short:'法拉盛浙里', addr:'136-20 38th Ave, Flushing, NY', who:'法拉盛第四餐 · 可选百老汇', title:'圣诞夜江浙大餐：米其林入选“浙里”（可选晚7点 Wicked）', desc:'招牌东坡肉、龙井茶香鸡与鲜芋仙热芋圆；或让长辈早回酒店休息，大人带娃去看百老汇《Wicked》圣诞夜专场！', note:'<strong>订位链接：</strong>详见「美食」页。' }
+        }
+      ],
+      4: [
+        { lat:40.7597, lng:-73.8330, time:'8:15 AM – 9:30 AM', tagType:'meal', isFood:true,
+          en:{ short:'Asian Jewels Dim Sum', addr:'133-30 39th Ave, Flushing, NY', who:'Flushing Finale · Sunny 50°F', title:'Checkout & Farewell Dim Sum · Asian Jewels', desc:'Check out of DoubleTree LGA with luggage loaded and enjoy farewell round-table dim sum at Asian Jewels first (while your dog stays cozy at My Pawtel!), plus grab Fay Da Bakery buns for the road.', note:'<strong>Smart Order:</strong> Eat dim sum first, then pick up your dog 6 min north.' },
+          zh:{ short:'敦城告别早茶', addr:'133-30 39th Ave, Flushing, NY', who:'法拉盛告别早茶 · 晴50°F', title:'酒店退房 + 敦城海鲜酒家告别早茶', desc:'退房装好行李，趁狗狗还在 My Pawtel 舒心待着，先享用最后一顿广式早茶并买飞达蛋挞菠萝包当返程零食！', note:'<strong>贴心顺序：</strong>先吃完早茶再往北开6分钟接狗狗。' }
+        },
+        { lat:40.7748, lng:-73.8465, time:'9:45 AM – 10:00 AM', tagType:'', isFood:false,
+          en:{ short:'My Pawtel (Dog Pick-Up)', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'Pick Up Pup!', title:'Morning Dog Pick-Up · My Pawtel (Flushing)', desc:'Just 6 min north of Asian Jewels. Reunite with your pup on a bright, sunny 50°F morning!', note:'<strong>My Pawtel:</strong> Open from 7:30 AM · (347) 953-6888.' },
+          zh:{ short:'My Pawtel 接狗狗', addr:'25-73 College Point Blvd, Flushing, NY 11354', who:'接回毛孩子', title:'上午接狗狗回家 · 法拉盛 My Pawtel', desc:'距敦城仅6分钟，在阳光明媚、50°F的舒适清晨接回毛孩子！', note:'<strong>My Pawtel：</strong>早上 7:30 开门 · (347) 953-6888。' },
+          cta:[{ en:'My Pawtel Website', zh:'My Pawtel 官网', url:'https://mypawtel.com/', primary:false }]
+        },
+        { lat:40.7463, lng:-73.8451, time:'10:05 AM – 10:30 AM', tagType:'', isFood:false,
+          en:{ short:'Flushing Meadows Unisphere', addr:'Flushing Meadows Corona Park, Queens, NY', who:'Sunny 50°F Dog Walk Bonus!', title:'Quick Sunny Dog Walk & Unisphere Photo (5 Min Away)', desc:'Take advantage of sunny 50°F weather right after boarding! A flat 15-minute stroll by the iconic Unisphere lets your dog stretch his legs before the mall & drive home—and gives all 7 + pup a bright sunny family photo.', note:'<strong>Zero Hassle:</strong> Easy parkway access straight to the FREE westbound GW Bridge.' },
+          zh:{ short:'法拉盛草原公园地球仪', addr:'Flushing Meadows Corona Park, Queens, NY', who:'50°F 晴日遛狗彩蛋！', title:'阳光遛狗 + 纽约标志大地球仪全家福（仅5分钟）', desc:'趁周六大晴天50°F，刚接出狗狗来平坦开阔的草原公园溜达15分钟活动筋骨，全家七人加狗狗在大地球仪前拍张阳光大合影！', note:'<strong>顺路省心：</strong>出门即上高速西行免费过 GW 大桥。' }
+        },
+        { lat:40.8085, lng:-74.0681, time:'11:00 AM – 3:15 PM', tagType:'split', isFood:false,
+          en:{ short:'American Dream Mall', addr:'1 American Dream Way, East Rutherford, NJ', who:'Pet-Friendly Concourses · Split', title:'American Dream Mega-Mall (100% Open Dec 26)', desc:'Westbound GW Bridge is $0 toll! Park Deck A/B ($5 flat covered garage). Kids hit Nickelodeon Universe coasters or Big SNOW; seniors stroll The Garden & warm concourses; rotate for the heated Dream Wheel & lunch!', note:'<strong>Dog Policy Tip:</strong> Leashed dogs ARE welcome in common concourses (free dog strollers ≤20 lb at Security!), but NOT inside theme parks, Dream Wheel, SEA LIFE, or food courts.' },
+          zh:{ short:'美国梦商场', addr:'1 American Dream Way, East Rutherford, NJ', who:'公共区宠物友好 · 轮流陪伴', title:'新泽西美国梦超级商场（12月26日全馆开放）', desc:'西向过 GW 大桥免费！停 Deck A/B 室内车库（全天$5）。孩子玩过山车/滑雪；长辈逛花园瀑布；大家分批坐恒温摩天轮吃亚洲美食广场！', note:'<strong>带狗提示：</strong>牵绳狗狗可进公共走廊（安保处免费借20磅以下宠物推车），不可进游乐园、摩天轮、水族馆与美食广场，家人轮流在中庭陪伴。' },
+          cta:[{ en:'Official Tickets', zh:'美国梦官网', url:'https://www.americandream.com/', primary:true }, { en:'Tripster (-20%)', zh:'Tripster 折扣', url:'https://www.tripster.com/detail/american-dream', primary:false }]
+        },
+        { lat:41.0706, lng:-73.8810, time:'3:30 PM – 7:45 PM', tagType:'', isFood:false,
+          en:{ short:'Mario Cuomo Bridge Home', addr:'I-87 North → Lexington, MA (~220 mi)', who:'Dry Sunny Drive · All 7 + Dog', title:'Smooth Sunny Return: American Dream → Lexington, MA', desc:'Clear, dry highways all the way home! Skip the $23.30 eastbound GW Bridge—head north via Palisades Pkwy / I-87 over the Mario Cuomo Bridge (~$9) → I-287 E → I-684 N → I-84 E → I-90 E home by ~7:45 PM.', note:'<strong>Savings:</strong> Saves ~$14 per MA E-ZPass car with zero weather delays.' },
+          zh:{ short:'Cuomo 大桥返程', addr:'I-87 北上 → 麻省 Lexington（约220英里）', who:'晴朗顺畅 · 全家+狗狗', title:'晴日顺路返程：美国梦 → Lexington（避开 GW 大桥）', desc:'一路晴朗无冰雪！走 Palisades 风景公路 / I-87 北上经 Mario Cuomo 大桥（仅约$9）→ I-287 → I-684 → I-84 → I-90，约晚7:45温馨到家！', note:'<strong>省钱省时：</strong>每车立省约$14且全程无雨雪延误。' },
+          cta:[{ en:'Return Google Maps', zh:'返程谷歌导航', url:'https://www.google.com/maps/dir/?api=1&origin=American+Dream,+1+American+Dream+Way,+East+Rutherford,+NJ+07073&destination=Lexington,+MA&waypoints=Governor+Mario+M.+Cuomo+Bridge,+NY&travelmode=driving', primary:false }]
+        }
+      ]
+    };
+
+    function getActiveDaysData() { return planMode === 'weather' ? WEATHER_DAYS_DATA : DAYS_DATA; }
+    function getActiveDayDirs() { return planMode === 'weather' ? WEATHER_DAY_DIRS : DAY_DIRS; }
 
     const DAY_DIRS = {
       1: { en:'Open Day I Route in Google Maps ↗', zh:'在谷歌地图打开第一天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=25-73+College+Point+Blvd,+Flushing,+NY+11354&destination=Haidilao+Hot+Pot,+Flushing,+NY&waypoints=New+World+Mall,+Flushing,+NY|DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY|Gantry+Plaza+State+Park,+Long+Island+City,+NY|84th+St+%26+12th+Ave,+Brooklyn,+NY&travelmode=driving' },
@@ -984,7 +1137,8 @@
       {
         enTitle:'Senior Comfort, Kids, Dog & Car Kit', zhTitle:'长辈保暖、孩子、狗狗与自驾准备',
         items:[
-          { id:'s1', en:'Seniors: non-slip winter boots, 20+ HotHands warmers, meds + hot tea thermos', zh:'长辈装备：防滑保暖冬靴、20+副暖宝宝、常用药与热水保温杯' },
+          { id:'w1', en:'Weather gear (67°F heavy rain Dec 23–24 → 45°F crisp Dec 25–26): hooded waterproof rain jackets, waterproof shoes, light layers + warm coats', zh:'应对25°F大温差：连帽防风雨衣、防水鞋与轻便内搭（23–24日67°F大雨大风），外加保暖羽绒服（25–26日骤降至45°F）' },
+          { id:'s1', en:'Seniors: non-slip waterproof boots, compact windproof umbrellas, meds + hot tea thermos', zh:'长辈装备：防滑防水靴、抗风折叠伞、常用药与热水保温杯' },
           { id:'s2', en:'Wheelchair note: Free manual wheelchairs at The Met (81st St) & American Dream', zh:'无障碍备忘：大都会（81街）与美国梦客服处均可免费借用轮椅' },
           { id:'k1', en:'Kids (10 & 13): tall thick skating socks, waterproof gloves, phone power banks', zh:'孩子装备：高筒厚滑冰袜、防水手套、充电宝（低温耗电快）' },
           { id:'k2', en:'Small cash ($20–$40) for Flushing bakeries, boba & New World Food Court', zh:'备少量现金（$20–$40）用于法拉盛饼屋、奶茶与美食广场' },
@@ -1040,7 +1194,7 @@
     function updateRouteLine(dk) {
       if (!proMap || !mapReady) return;
       ensureRouteLayers();
-      const stops = DAYS_DATA[dk] || DAYS_DATA[1];
+      const stops = getActiveDaysData()[dk] || getActiveDaysData()[1];
       const coords = stops.map(st => [st.lng, st.lat]);
       const src = proMap.getSource('day-route');
       if (src) {
@@ -1068,7 +1222,7 @@
           updateRouteLine(currentDay);
           if (!didInitialFit) {
             didInitialFit = true;
-            const stops = DAYS_DATA[currentDay] || DAYS_DATA[1];
+            const stops = getActiveDaysData()[currentDay] || getActiveDaysData()[1];
             if (stops.length) {
               const b = new maplibregl.LngLatBounds();
               stops.forEach(s => b.extend([s.lng, s.lat]));
@@ -1092,8 +1246,8 @@
     }
 
     function drawDayMap(dk, fit = true) {
-      const stops = DAYS_DATA[dk] || DAYS_DATA[1];
-      const dir = DAY_DIRS[dk] || DAY_DIRS[1];
+      const stops = getActiveDaysData()[dk] || getActiveDaysData()[1];
+      const dir = getActiveDayDirs()[dk] || getActiveDayDirs()[1];
       const rLink = document.getElementById('mapRouteLink');
       rLink.textContent = dir[lang];
       rLink.href = dir.url;
@@ -1131,7 +1285,7 @@
     }
 
     function highlightStop(idx, pan = false) {
-      const stops = DAYS_DATA[currentDay] || DAYS_DATA[1];
+      const stops = getActiveDaysData()[currentDay] || getActiveDaysData()[1];
       const st = stops[idx];
       if (!st) return;
       activeStopIdx = idx;
@@ -1187,6 +1341,9 @@
       document.getElementById('itinKicker').textContent = u.itinKicker;
       document.getElementById('itinHeading').textContent = u.itinHeading;
       document.getElementById('itinSub').textContent = u.itinSub;
+      document.getElementById('planWeatherBtn').textContent = u.planWeatherBtn;
+      document.getElementById('planClassicBtn').textContent = u.planClassicBtn;
+      document.getElementById('planNote').innerHTML = planMode === 'weather' ? u.planNoteWeather : u.planNoteClassic;
 
       document.getElementById('foodKicker').textContent = u.foodKicker;
       document.getElementById('foodHeading').textContent = u.foodHeading;
@@ -1224,20 +1381,25 @@
     }
 
     function renderDayStrip() {
-      document.getElementById('dayStrip').innerHTML = DAY_CARDS.map(c => `
+      document.getElementById('dayStrip').innerHTML = DAY_CARDS.map(c => {
+        const title = planMode === 'weather' ? (lang==='en'?c.enTitleWx:c.zhTitleWx) : (lang==='en'?c.enTitle:c.zhTitle);
+        const wx = lang === 'en' ? c.enWx : c.zhWx;
+        return `
         <article class="day-card ${currentDay === c.id ? 'active' : ''}" data-day="${c.id}">
-          <div class="day-card-img"><img src="${PHOTOS[c.photo]}" alt="${lang==='en'?c.enTitle:c.zhTitle}" /></div>
+          <div class="day-card-img"><img src="${PHOTOS[c.photo]}" alt="${title}" /></div>
           <div class="day-card-body">
             <div class="day-card-num">${lang==='en'?c.enNum:c.zhNum}</div>
-            <div class="day-card-title">${lang==='en'?c.enTitle:c.zhTitle}</div>
+            <div class="day-card-title">${title}</div>
+            <div class="day-card-wx ${c.wxClass}">${wx}</div>
           </div>
         </article>
-      `).join('');
+      `;
+      }).join('');
       document.querySelectorAll('.day-card').forEach(el => el.addEventListener('click', () => selectDay(el.dataset.day)));
     }
 
     function renderTimeline() {
-      const stops = DAYS_DATA[currentDay] || DAYS_DATA[1];
+      const stops = getActiveDaysData()[currentDay] || getActiveDaysData()[1];
       const box = document.getElementById('dayContent');
       box.innerHTML = `<div class="stop-list">${stops.map((st, idx) => {
         const t = st[lang];
@@ -1411,6 +1573,16 @@
       drawDayMap(dk, true);
     }
 
+    function setPlanMode(next) {
+      planMode = next;
+      document.getElementById('planWeatherBtn').classList.toggle('active', planMode === 'weather');
+      document.getElementById('planClassicBtn').classList.toggle('active', planMode === 'classic');
+      document.getElementById('planNote').innerHTML = planMode === 'weather' ? UI[lang].planNoteWeather : UI[lang].planNoteClassic;
+      renderDayStrip();
+      renderTimeline();
+      drawDayMap(currentDay, true);
+    }
+
     function setLanguage(next) {
       lang = next;
       document.getElementById('langEnBtn').classList.toggle('active', lang === 'en');
@@ -1426,6 +1598,8 @@
       renderChecklist();
     }
 
+    document.getElementById('planWeatherBtn').addEventListener('click', () => setPlanMode('weather'));
+    document.getElementById('planClassicBtn').addEventListener('click', () => setPlanMode('classic'));
     document.getElementById('langEnBtn').addEventListener('click', () => setLanguage('en'));
     document.getElementById('langZhBtn').addEventListener('click', () => setLanguage('zh'));
     document.getElementById('resetChecklistBtn').addEventListener('click', () => { checkedState = {}; persistChecks(); renderChecklist(); });
