@@ -22,9 +22,9 @@
         <Point><coordinates>-73.8765,40.7628,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>🌉 Dec 26 Return Hack: Mario Cuomo Bridge</name>
-        <description>Take Palisades Pkwy / I-87 over Mario Cuomo Bridge (~$9) instead of $23.30 eastbound GW Bridge MA E-ZPass toll + holiday backup.</description>
-        <Point><coordinates>-73.8810,41.0706,0</coordinates></Point>
+        <name>🌉 Dec 26 Return: Bronx-Whitestone Bridge</name>
+        <description>Straight home from Flushing: Whitestone Bridge ($12.03 MA E-ZPass) → Hutchinson Pkwy → I-684 → I-84 → I-90. Lunch at Rein&apos;s Deli on the way.</description>
+        <Point><coordinates>-73.8290,40.8013,0</coordinates></Point>
       </Placemark>
     </Folder>
 
@@ -58,21 +58,16 @@
     </Folder>
 
     <Folder>
-      <name>Day 2 · Thu Dec 24 (Christmas Eve — The Met &amp; 5th Ave)</name>
+      <name>Day 2 · Thu Dec 24 (Christmas Eve — The Met &amp; American Dream)</name>
       <Placemark>
         <name>🏛️ The Metropolitan Museum of Art (The Met)</name>
         <description>1000 Fifth Ave, New York, NY 10028. OPEN Christmas Eve (Closed Wed &amp; Dec 25!). Step-free entrance &amp; free wheelchairs at 81st St. Tickets ($143 for all 7, 10yo FREE): https://www.metmuseum.org/plan-your-visit/admission-tickets | SpotHero UES: https://spothero.com/search?kind=destination&amp;id=48155</description>
         <Point><coordinates>-73.9631,40.7794,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>🌳 Central Park (Bethesda Terrace &amp; Bow Bridge)</name>
-        <description>Mid-Park at 72nd St. Rent 2 blanketed pedicabs (~30 min) for the 3 seniors right outside The Met!</description>
-        <Point><coordinates>-73.9708,40.7738,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>⛪ St. Patrick's Cathedral &amp; 5th Ave Holiday Windows</name>
-        <description>Fifth Ave &amp; 50th St. Leave car parked in UES; ride M1–M4 bus or 2 cabs down 5th Ave to see Bergdorf, Cartier, Saks Light Show &amp; heated St. Patrick's.</description>
-        <Point><coordinates>-73.9760,40.7585,0</coordinates></Point>
+        <name>🎡 American Dream Mall (East Rutherford, NJ)</name>
+        <description>1 American Dream Way, East Rutherford, NJ 07073. Christmas Eve afternoon 1:30–5:15 PM (closes early — confirm hours!). ~40 min from The Met via FREE westbound GW Bridge. $5 covered garage, Nickelodeon Universe, Big SNOW, Dream Wheel &amp; food hall. Tickets: https://www.americandream.com/</description>
+        <Point><coordinates>-74.0681,40.8085,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>🦆 Christmas Eve Feast: Jiang Nan (Flushing)</name>
@@ -82,21 +77,26 @@
     </Folder>
 
     <Folder>
-      <name>Day 3 · Fri Dec 25 (Christmas Day — Rockefeller &amp; SUMMIT)</name>
+      <name>Day 3 · Fri Dec 25 (Christmas Day — Rockefeller, 5th Ave &amp; Empire State)</name>
       <Placemark>
         <name>🎄 Rockefeller Christmas Tree &amp; The Rink</name>
         <description>45 Rockefeller Plaza, New York, NY 10111. Tree lit 24 HOURS on Christmas Day! Book morning skate slot: https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/</description>
         <Point><coordinates>-73.9784,40.7587,0</coordinates></Point>
       </Placemark>
       <Placemark>
+        <name>⛪ St. Patrick&apos;s Cathedral &amp; 5th Ave Holiday Windows</name>
+        <description>Fifth Ave &amp; 50th St. Right across from the Rockefeller Tree — Bergdorf, Cartier &amp; Saks windows plus St. Patrick&apos;s Cathedral (moved from Dec 24).</description>
+        <Point><coordinates>-73.9760,40.7585,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
         <name>❄️ Grand Central &amp; Bryant Park Winter Village</name>
-        <description>42nd St &amp; 6th Ave. Whispering Gallery in Grand Central + heated Bryant Park Lodge + Holiday Shops (open 12–5 PM Christmas Day!). Directly beside SUMMIT!</description>
+        <description>42nd St &amp; 6th Ave. Whispering Gallery in Grand Central + heated Bryant Park Lodge + Holiday Shops (open 12–5 PM Christmas Day!). 5-min drive/cab to the Empire State Building.</description>
         <Point><coordinates>-73.9832,40.7536,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>✨ SUMMIT One Vanderbilt (3:45 PM Sunset!)</name>
-        <description>45 E 42nd St (Grand Central), New York, NY 10017. Open Christmas Day! Enter 3:45 PM for Daylight → 4:33 PM Sunset → Night overlooking Empire State &amp; Chrysler Buildings. 3 heated glass floors (91-93F), mirrored rooms &amp; wheelchair accessible. Wear pants &amp; flat shoes! Book: https://summitov.com/</description>
-        <Point><coordinates>-73.9786,40.7530,0</coordinates></Point>
+        <name>🌆 Empire State Building (3:45 PM Sunset!)</name>
+        <description>20 W 34th St, New York, NY 10001. Open 365 days! Enter 3:45 PM for Daylight → 4:33 PM Sunset → Night. Heated indoor 80th-fl gallery for seniors + open-air 86th-fl deck. Buy 86th Floor only (skip +$35 102nd). Book: https://www.esbnyc.com/buy-tickets</description>
+        <Point><coordinates>-73.9857,40.7484,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>🏮 Christmas Night Feast: CheLi (Flushing)</name>
@@ -106,7 +106,7 @@
     </Folder>
 
     <Folder>
-      <name>Day 4 · Sat Dec 26 (Farewell Dim Sum, Dog Pick-Up &amp; American Dream)</name>
+      <name>Day 4 · Sat Dec 26 (Farewell Dim Sum, Dog Pick-Up &amp; Home)</name>
       <Placemark>
         <name>🥟 Farewell Dim Sum: Asian Jewels (Flushing)</name>
         <description>133-30 39th Ave, Flushing, NY 11354. Classic giant round tables &amp; early dim sum before picking up your dog!</description>
@@ -114,13 +114,8 @@
       </Placemark>
       <Placemark>
         <name>🐾 Morning Dog Pick-Up: My Pawtel (Flushing)</name>
-        <description>25-73 College Point Blvd, Flushing, NY 11354. 6 min north of Asian Jewels, right next to the highway heading west over the FREE westbound GW Bridge to NJ! Phone: (347) 953-6888.</description>
+        <description>25-73 College Point Blvd, Flushing, NY 11354. 6 min north of Asian Jewels, right next to the Whitestone Expy — straight home over the Whitestone Bridge! Phone: (347) 953-6888.</description>
         <Point><coordinates>-73.8465,40.7748,0</coordinates></Point>
-      </Placemark>
-      <Placemark>
-        <name>🎡 American Dream Mall (East Rutherford, NJ)</name>
-        <description>1 American Dream Way, East Rutherford, NJ 07073. 100% OPEN Dec 26 ($5 covered garage keeps luggage safe!). Leashed dogs are welcome in common concourses (free dog strollers &lt;=20 lb at Security), but not inside theme parks, Dream Wheel, SEA LIFE, or food courts. Tickets: https://www.americandream.com/</description>
-        <Point><coordinates>-74.0681,40.8085,0</coordinates></Point>
       </Placemark>
     </Folder>
   </Document>
