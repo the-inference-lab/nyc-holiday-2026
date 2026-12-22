@@ -11,7 +11,7 @@ DTSTAMP:20261218T230000Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
 SUMMARY:🚨 Book NYC Tickets & Flushing Tables for 7
-DESCRIPTION:Book ASAP:\n1. Rockefeller Rink (Dec 25 morning): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. SUMMIT One Vanderbilt (Dec 25 3:45 PM): https://summitov.com/\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
+DESCRIPTION:Book ASAP:\n1. Rockefeller Rink (Dec 25 morning): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. Empire State Building 86th Fl (Dec 25 3:45 PM): https://www.esbnyc.com/buy-tickets\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. American Dream (Dec 24 1:30-4:30 PM, confirm Eve hours): https://www.americandream.com/\n6. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d1-drive@travel
@@ -62,37 +62,28 @@ BEGIN:VEVENT
 UID:nyc2026-d2-met@travel
 DTSTAMP:20261218T230000Z
 DTSTART;TZID=America/New_York:20261224T100000
-DTEND;TZID=America/New_York:20261224T133000
+DTEND;TZID=America/New_York:20261224T124500
 SUMMARY:🏛️ The Metropolitan Museum of Art (Christmas Eve!)
 LOCATION:1000 Fifth Ave, New York, NY 10028
-DESCRIPTION:Cross FREE Queensboro Bridge (Upper Roadway -> E 62nd St) to avoid $9 Congestion & $24 RFK tolls! Drop seniors at step-free 81st St door (free wheelchairs!). Highlights: Christmas Tree & Crèche (Gal 305), Temple of Dendur (131), Arms & Armor (371), Astor Chinese Garden Court (217).
+DESCRIPTION:Cross FREE Queensboro Bridge (Upper Roadway -> E 62nd St) to avoid $9 Congestion & $24 RFK tolls! Drop seniors at step-free 81st St door (free wheelchairs!). Highlights: Christmas Tree & Crèche (Gal 305), Temple of Dendur (131), Arms & Armor (371), Astor Chinese Garden Court (217). Leave by 12:45 PM for American Dream.
 END:VEVENT
 BEGIN:VEVENT
-UID:nyc2026-d2-cp@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261224T134500
-DTEND;TZID=America/New_York:20261224T151500
-SUMMARY:🌳 Central Park Stroll & Blanketed Pedicabs
-LOCATION:Bethesda Terrace, Central Park, New York, NY 10024
-DESCRIPTION:Hire 2 blanketed pedicabs (~30 min) right outside The Met so seniors effortlessly see Bethesda Fountain & Bow Bridge.
-END:VEVENT
-BEGIN:VEVENT
-UID:nyc2026-d2-5th@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T174500
-SUMMARY:🎄 5th Ave Holiday Windows, Saks Light Show & St. Patrick's
-LOCATION:Fifth Ave & 50th St, New York, NY 10022
-DESCRIPTION:Leave car parked in UES; ride M1-M4 bus or 2 cabs down 5th Ave to avoid Christmas Eve gridlock & $9 toll. Warm up inside St. Patrick's Cathedral!
+UID:nyc2026-d2-amdream@travel
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/New_York:20261224T133000
+DTEND;TZID=America/New_York:20261224T171500
+SUMMARY:🎡 American Dream Mall (NJ) — Christmas Eve Afternoon
+LOCATION:1 American Dream Way, East Rutherford, NJ 07073
+DESCRIPTION:~40 min from The Met via Harlem River Dr -> westbound GW Bridge (FREE) -> NJ-3. Park Deck A/B ($5 flat covered). Hot lunch at the food hall, then kids ride Nickelodeon Universe / Big SNOW while seniors stroll The Garden (free wheelchairs); regroup for the heated Dream Wheel. Closes early on Christmas Eve — confirm hours! Dog stays at My Pawtel today. https://www.americandream.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d2-dinner@travel
 DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261224T184500
+DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T203000
 SUMMARY:🦆 Flushing Meal #3: Christmas Eve Banquet at Jiang Nan
 LOCATION:133-42 39th Ave, Flushing, NY 11354
-DESCRIPTION:Phone: (718) 353-8855 | Michelin-recommended Peking Duck & grilled whole fish.
+DESCRIPTION:Leave American Dream by 5:15 PM: GW Bridge east ($23.30) -> Harlem River Dr -> FDR -> free Queensboro Bridge -> Flushing (~60-75 min). Phone: (718) 353-8855 | Michelin-recommended Peking Duck & grilled whole fish.
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d3-rock@travel
@@ -104,22 +95,31 @@ LOCATION:45 Rockefeller Plaza, New York, NY 10111
 DESCRIPTION:Tree lit 24 HOURS on Christmas Day! NYC street parking meters are FREE Dec 25 ($9 Congestion below 60th still applies). Seniors watch warmly from Channel Gardens / 30 Rock Concourse.
 END:VEVENT
 BEGIN:VEVENT
-UID:nyc2026-d3-bryant@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T143000
-SUMMARY:❄️ Grand Central Whispering Gallery & Bryant Park Winter Village
-LOCATION:42nd St & 6th Ave, New York, NY 10018
-DESCRIPTION:Test Grand Central's Whispering Gallery outside Oyster Bar, warm lunch at Bryant Park Lodge & Holiday Shops (open 12-5 PM Christmas Day).
+UID:nyc2026-d3-5th@travel
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/New_York:20261225T114500
+DTEND;TZID=America/New_York:20261225T124500
+SUMMARY:🎄 5th Ave Holiday Windows & St. Patrick's Cathedral
+LOCATION:Fifth Ave & 50th St, New York, NY 10022
+DESCRIPTION:Right across from the Rockefeller Tree: Saks, Cartier & Bergdorf windows, then step inside St. Patrick's Cathedral (moved from Dec 24).
 END:VEVENT
 BEGIN:VEVENT
-UID:nyc2026-d3-summit@travel
-DTSTAMP:20261221T195000Z
+UID:nyc2026-d3-bryant@travel
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/New_York:20261225T130000
+DTEND;TZID=America/New_York:20261225T151500
+SUMMARY:❄️ Grand Central Whispering Gallery & Bryant Park Winter Village
+LOCATION:42nd St & 6th Ave, New York, NY 10018
+DESCRIPTION:Warm lunch at Bryant Park Lodge & Holiday Shops (open 12-5 PM Christmas Day), then test Grand Central's Whispering Gallery outside Oyster Bar. ESB is a 5-min drive/cab down 5th Ave.
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d3-esb@travel
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/New_York:20261225T154500
 DTEND;TZID=America/New_York:20261225T173000
-SUMMARY:✨ SUMMIT One Vanderbilt — Daylight → 4:33 PM Sunset → Night
-LOCATION:45 E 42nd St, New York, NY 10017
-DESCRIPTION:Timed entry 3:45 PM catches Daylight, 4:33 PM Sunset & Christmas lights overlooking the Empire State & Chrysler Buildings! 3 heated glass floors (91-93F), mirrored rooms, floating silver balloons & wheelchair accessible. Wear pants & flat shoes! Book: https://summitov.com/
+SUMMARY:🌆 Empire State Building — Daylight → 4:33 PM Sunset → Night
+LOCATION:20 W 34th St, New York, NY 10001
+DESCRIPTION:Timed entry 3:45 PM catches Daylight, 4:33 PM Sunset & Christmas lights on one ticket. 2nd-fl King Kong exhibit, heated indoor 80th-fl glass gallery (great for seniors) & open-air 86th-fl deck. Buy 86th Floor only (skip +$35 102nd). Book: https://www.esbnyc.com/buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d3-dinner@travel
@@ -146,24 +146,15 @@ DTSTART;TZID=America/New_York:20261226T094500
 DTEND;TZID=America/New_York:20261226T100500
 SUMMARY:🐾 Morning Dog Pick-Up: My Pawtel (Flushing)
 LOCATION:25-73 College Point Blvd, Flushing, NY 11354
-DESCRIPTION:6 min north of Asian Jewels and right next to the highway ramp heading west over the FREE westbound GW Bridge to NJ. Phone/Text: (347) 953-6888 | https://mypawtel.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:nyc2026-d4-amdream@travel
-DTSTAMP:20261219T201000Z
-DTSTART;TZID=America/New_York:20261226T104500
-DTEND;TZID=America/New_York:20261226T151500
-SUMMARY:🎡 American Dream Mall (NJ) — Kids Coasters + Pet-Friendly Concourses
-LOCATION:1 American Dream Way, East Rutherford, NJ 07073
-DESCRIPTION:Westbound GW Bridge into NJ is FREE! Park Deck A/B ($5 flat, keeps luggage safe). Leashed dogs ARE welcome in American Dream common concourses (free dog strollers <=20 lb at Security), but NOT inside theme parks, Dream Wheel, SEA LIFE, or food courts — rotate watching your pup in the warm concourse atrium while others ride/eat!
+DESCRIPTION:6 min north of Asian Jewels and right next to the Whitestone Expy ramp — head straight home over the Whitestone Bridge. Phone/Text: (347) 953-6888 | https://mypawtel.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d4-home@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261226T153000
-DTEND;TZID=America/New_York:20261226T194500
-SUMMARY:🏠 Drive Home: American Dream NJ → Lexington, MA (Mario Cuomo Hack)
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/New_York:20261226T100500
+DTEND;TZID=America/New_York:20261226T144500
+SUMMARY:🏠 Drive Home: Flushing → Lexington, MA
 LOCATION:Lexington, MA
-DESCRIPTION:Skip the $23.30 eastbound GW Bridge! Head north via Palisades Pkwy / I-87 over Mario Cuomo Bridge (~$9) -> I-287 E -> I-684 N -> I-84 E -> I-90 E (~220 mi, home ~7:45 PM).
+DESCRIPTION:Retrace the outbound route: Whitestone Bridge ($12.03) -> Hutchinson Pkwy -> I-684 N -> I-84 E -> I-90 E (~215 mi). Lunch break at Rein's Deli (Vernon, CT). Home ~2:45 PM.
 END:VEVENT
 END:VCALENDAR
