@@ -11,7 +11,7 @@ DTSTAMP:20261218T230000Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
 SUMMARY:🚨 Book NYC Tickets & Flushing Tables for 7
-DESCRIPTION:Book ASAP (4 days out):\n1. Rockefeller Rink (Dec 25 9:30 AM): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. Empire State Building (Dec 25 3:45 PM): https://www.esbnyc.com/buy-tickets\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
+DESCRIPTION:Book ASAP:\n1. Rockefeller Rink (Dec 25 morning): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. SUMMIT One Vanderbilt (Dec 25 3:45 PM): https://summitov.com/\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d1-drive@travel
@@ -113,13 +113,13 @@ LOCATION:42nd St & 6th Ave, New York, NY 10018
 DESCRIPTION:Test Grand Central's Whispering Gallery outside Oyster Bar, warm lunch at Bryant Park Lodge & Holiday Shops (open 12-5 PM Christmas Day).
 END:VEVENT
 BEGIN:VEVENT
-UID:nyc2026-d3-esb@travel
-DTSTAMP:20261218T230000Z
+UID:nyc2026-d3-summit@travel
+DTSTAMP:20261221T195000Z
 DTSTART;TZID=America/New_York:20261225T154500
 DTEND;TZID=America/New_York:20261225T173000
-SUMMARY:🏙️ Empire State Building — Daylight → 4:33 PM Sunset → Night
-LOCATION:20 W 34th St, New York, NY 10001
-DESCRIPTION:Timed entry 3:45 PM catches Daylight, 4:33 PM Sunset & Christmas lights in one visit! Heated indoor 80th-fl deck for seniors + King Kong hands on 2nd fl for kids.
+SUMMARY:✨ SUMMIT One Vanderbilt — Daylight → 4:33 PM Sunset → Night
+LOCATION:45 E 42nd St, New York, NY 10017
+DESCRIPTION:Timed entry 3:45 PM catches Daylight, 4:33 PM Sunset & Christmas lights overlooking the Empire State & Chrysler Buildings! 3 heated glass floors (91-93F), mirrored rooms, floating silver balloons & wheelchair accessible. Wear pants & flat shoes! Book: https://summitov.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d3-dinner@travel

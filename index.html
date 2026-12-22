@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="googlebot" content="noindex, nofollow" />
   <title>New York at Christmas · 纽约圣诞家旅 · Dec 23–26, 2026</title>
-  <meta name="description" content="Private 4-day NYC Christmas itinerary for 7 travelers (Dec 23–26, 2026) — Lexington, MA to NYC · 大都会博物馆、洛克菲勒滑冰、帝国大厦日落、美国梦商场与法拉盛中餐指南。" />
+  <meta name="description" content="Private 4-day NYC Christmas itinerary for 7 travelers (Dec 23–26, 2026) — Lexington, MA to NYC · 大都会博物馆、洛克菲勒滑冰、SUMMIT云端观景台日落、美国梦商场与法拉盛中餐指南。" />
   <meta property="og:title" content="New York at Christmas · 纽约圣诞家旅 (Dec 23–26)" />
   <meta property="og:description" content="4-day multi-generational NYC holiday tour with maps, Flushing Chinese dining, shows, deals &amp; checklist · 三代七人纽约圣诞四日自驾攻略。" />
   <meta property="og:type" content="website" />
@@ -667,7 +667,7 @@
     let currentDay = '1';
     let activeStopIdx = 0;
     let vehicleCount = 1;
-    let selectedBudgetIds = { met:true, esb:true, rink:true, nick:true, wheel:true, pedicab:true, food:true, sealife:false, rockettes:false, broadway:false, summit:false, nybg:false, hotel:false };
+    let selectedBudgetIds = { met:true, summit:true, rink:true, nick:true, wheel:true, pedicab:true, food:true, sealife:false, rockettes:false, broadway:false, amnh:false, nybg:false, hotel:false };
     let checkedState = {};
 
     const UI = {
@@ -681,7 +681,7 @@
           ['Travelers', '2 Adults · Ages 10 & 13 · 3 Seniors'],
           ['Home Base', 'DoubleTree by Hilton LGA'],
           ['Driving', 'Lexington, MA ↔ Queens (~215 mi)'],
-          ['Christmas Sunset', '4:33 PM · 3:45 PM ESB Entry']
+          ['Christmas Sunset', '4:33 PM · 3:45 PM SUMMIT Entry']
         ],
         itinKicker: 'Four-Day Schedule & Interactive Route Map', itinHeading: 'Daily Itinerary',
         itinSub: 'Hover over or click any stop in the schedule to highlight its exact location along the day’s route on the map.',
@@ -697,7 +697,7 @@
         dealsKicker: 'Official Booking Desk', dealsHeading: 'Tickets, Deals & Toll Strategy',
         dealsSub: 'Verified official portals, vetted discount checkers, and Massachusetts E-ZPass bridge savings.',
         verdictTitle: 'Skip CityPASS & Go City — Save $450 to $700',
-        verdictBody: 'New York CityPASS ($149 Adult / $129 Child) does not cover The Met, Rockefeller Ice Skating, Broadway, or American Dream—only the Empire State Building. Booking direct with senior/student/free-child pricing, morning skating, American Dream combos, and free bridge hacks saves hundreds.',
+        verdictBody: 'New York CityPASS ($149 Adult / $129 Child) covers NONE of your itinerary—neither The Met, SUMMIT One Vanderbilt, Rockefeller Ice Skating, Broadway, nor American Dream. Booking direct with senior/student/free-child pricing, morning skating, American Dream combos, and free bridge hacks saves hundreds.',
         radarTitle: 'Holiday Hours Radar · Dec 23–26, 2026',
         radarCols: ['Attraction', 'Wed Dec 23', 'Thu Dec 24 (Eve)', 'Fri Dec 25 (Christmas)', 'Sat Dec 26'],
         checkKicker: 'Five Days Until Departure', checkHeading: 'Booking & Packing Checklist',
@@ -714,12 +714,12 @@
         nav: { itinerary:'行程', food:'美食', shows:'演出', tickets:'门票', checklist:'清单' },
         heroKicker: '家庭私人定制行程 · 2026年12月23日 – 26日',
         heroTitle: '圣诞季<em>纽约</em>四日臻享之旅',
-        heroLead: '专为从麻省 Lexington 自驾出发的三代七口之家打造（2成人、10岁与13岁孩子、3位长辈），涵盖大都会博物馆、帝国大厦日落、洛克菲勒滑冰、百老汇可选演出与地道法拉盛中餐盛宴。',
+        heroLead: '专为从麻省 Lexington 自驾出发的三代七口之家打造（2成人、10岁与13岁孩子、3位长辈），涵盖大都会博物馆、SUMMIT云端观景台日落、洛克菲勒滑冰、百老汇可选演出与地道法拉盛中餐盛宴。',
         dossier: [
           ['出行人数', '2 成人 · 10岁 & 13岁 · 3 长辈'],
           ['下榻酒店', '拉瓜迪亚机场希尔顿逸林酒店'],
           ['自驾路线', 'Lexington, MA ↔ 皇后区（约215英里）'],
-          ['圣诞日落', '16:33 日落 · 15:45 登帝国大厦']
+          ['圣诞日落', '16:33 日落 · 15:45 登 SUMMIT']
         ],
         itinKicker: '四日精编行程与路线地图', itinHeading: '每日行程',
         itinSub: '鼠标悬停或点击右侧任意行程站点，左侧地图立即高亮显示对应位置与当日路线。',
@@ -735,7 +735,7 @@
         dealsKicker: '官方购票台与省钱方案', dealsHeading: '门票直达、最优优惠与过桥秘籍',
         dealsSub: '汇总各景点官方购票链接、折扣比价渠道及麻省 E-ZPass 过桥停车省钱攻略。',
         verdictTitle: '礼宾建议：不要买 CityPASS 或 Go City —— 立省 $450 至 $700',
-        verdictBody: '纽约 CityPASS（成人$149 / 儿童$129）不包含大都会博物馆、洛克菲勒滑冰、百老汇及美国梦商场，仅含帝国大厦一项。直接通过官网享长辈/学生/10岁免票、早场滑冰优惠与免费过桥策略更省数百美元。',
+        verdictBody: '纽约 CityPASS（成人$149 / 儿童$129）完全不包含本次行程中的大都会博物馆、SUMMIT 云端观景台、洛克菲勒滑冰、百老汇及美国梦商场。直接官网购票并利用长辈/学生/10岁免票、早场滑冰优惠与免费过桥策略可立省数百美元。',
         radarTitle: '圣诞假期开放时间雷达 · 2026年12月23日–26日',
         radarCols: ['景点与体验', '12月23日 (周三)', '12月24日 (平安夜)', '12月25日 (圣诞节)', '12月26日 (周六)'],
         checkKicker: '出发倒计时五天', checkHeading: '订票与行李清单',
@@ -752,14 +752,14 @@
     const DAY_CARDS = [
       { id:'1', photo:'flushing', enNum:'Day I · Dec 23', zhNum:'第一天 · 12月23日', enTitle:'Arrival & Evening Lights', zhTitle:'抵达、法拉盛与夜景' },
       { id:'2', photo:'met', enNum:'Day II · Dec 24', zhNum:'第二天 · 12月24日', enTitle:'The Met & Fifth Avenue', zhTitle:'大都会博物馆与第五大道' },
-      { id:'3', photo:'esb', enNum:'Day III · Dec 25', zhNum:'第三天 · 12月25日', enTitle:'Rockefeller & ESB Sunset', zhTitle:'洛克菲勒与帝国大厦日落' },
+      { id:'3', photo:'esb', enNum:'Day III · Dec 25', zhNum:'第三天 · 12月25日', enTitle:'Rockefeller & SUMMIT Sunset', zhTitle:'洛克菲勒与 SUMMIT 日落' },
       { id:'4', photo:'wheel', enNum:'Day IV · Dec 26', zhNum:'第四天 · 12月26日', enTitle:'American Dream & Home', zhTitle:'美国梦商场与顺路返程' }
     ];
 
     const DAY_DIRS = {
       1: { en:'Open Day I Route in Google Maps ↗', zh:'在谷歌地图打开第一天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=25-73+College+Point+Blvd,+Flushing,+NY+11354&destination=Haidilao+Hot+Pot,+Flushing,+NY&waypoints=New+World+Mall,+Flushing,+NY|DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY|Gantry+Plaza+State+Park,+Long+Island+City,+NY|84th+St+%26+12th+Ave,+Brooklyn,+NY&travelmode=driving' },
       2: { en:'Open Day II Route in Google Maps ↗', zh:'在谷歌地图打开第二天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Jiang+Nan,+Flushing,+NY&waypoints=Ed+Koch+Queensboro+Bridge,+NY|The+Metropolitan+Museum+of+Art,+1000+5th+Ave,+New+York,+NY&travelmode=driving' },
-      3: { en:'Open Day III Route in Google Maps ↗', zh:'在谷歌地图打开第三天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=CheLi,+Flushing,+NY&waypoints=Rockefeller+Center,+New+York,+NY|Bryant+Park,+New+York,+NY|Empire+State+Building,+20+W+34th+St,+New+York,+NY&travelmode=driving' },
+      3: { en:'Open Day III Route in Google Maps ↗', zh:'在谷歌地图打开第三天路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=CheLi,+Flushing,+NY&waypoints=Rockefeller+Center,+New+York,+NY|Bryant+Park,+New+York,+NY|SUMMIT+One+Vanderbilt,+45+E+42nd+St,+New+York,+NY&travelmode=driving' },
       4: { en:'Open Day IV Route → Lexington ↗', zh:'在谷歌地图打开第四天返程路线 ↗', url:'https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+New+York+LaGuardia+Airport,+East+Elmhurst,+NY&destination=Lexington,+MA&waypoints=Asian+Jewels+Seafood+Restaurant,+Flushing,+NY|25-73+College+Point+Blvd,+Flushing,+NY+11354|American+Dream,+East+Rutherford,+NJ|Governor+Mario+M.+Cuomo+Bridge,+NY&travelmode=driving' }
     };
 
@@ -816,14 +816,14 @@
           zh:{ short:'洛克菲勒滑冰场', addr:'45 Rockefeller Plaza, New York, NY', who:'全家七人 · 24h亮灯', title:'洛克菲勒圣诞树与早场冰上滑冰', desc:'订9:00–10:30早场滑冰立省$60–$120且人最少！三位长辈在暖气充足的30 Rock室内大堂或花园走廊观景。圣诞节当天纽约路边咪表免费！', note:'<strong>打卡点：</strong>步行1分钟即达无线电城与第六大道巨型圣诞红球。' },
           cta:[{ en:'Official Rink Booking', zh:'滑冰场官方预订', url:'https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/', primary:true }]
         },
-        { lat:40.7536, lng:-73.9832, time:'12:00 PM – 2:45 PM', tagType:'split', isFood:false,
-          en:{ short:'Bryant Park & Grand Central', addr:'42nd St & 6th Ave, New York, NY', who:'Midday Split Option', title:'Grand Central, Bryant Park & Optional SUMMIT / Rockettes', desc:'Kids test Grand Central’s Whispering Gallery, warm lunch at Bryant Park Lodge & Holiday Shops (open 12–5 PM Dec 25). Optional split: kids + adults visit mirrored SUMMIT One Vanderbilt or Radio City Rockettes while seniors rest!', note:'<strong>Cozy Anchors:</strong> Heated indoor seating at both Grand Central & Bryant Park Lodge.' },
-          zh:{ short:'布莱恩特公园', addr:'42街与第六大道交口', who:'午间可选分团', title:'中央车站回音廊、布莱恩特公园（可选 SUMMIT / 圣诞秀）', desc:'体验中央车站回音廊，在布莱恩特公园暖气木屋午餐并逛圣诞市集（12–17点开放）。可选分团：长辈喝茶或回酒店小憩，大人带娃去 SUMMIT 云端观景台或看无线电城圣诞秀！', note:'<strong>室内保暖：</strong>中央车站与公园木屋均暖气充足。' }
+        { lat:40.7536, lng:-73.9832, time:'12:00 PM – 3:15 PM', tagType:'split', isFood:false,
+          en:{ short:'Bryant Park & Grand Central', addr:'42nd St & 6th Ave, New York, NY', who:'Midday Split Option', title:'Bryant Park, Grand Central & Optional Rockettes', desc:'Warm lunch at Bryant Park Lodge & Holiday Shops (open 12–5 PM Dec 25), then walk 2 blocks east to test Grand Central’s Whispering Gallery right beside SUMMIT! Optional split: Radio City Rockettes or Nintendo NY while seniors rest warmly.', note:'<strong>Zero Detour:</strong> Grand Central connects directly to the SUMMIT One Vanderbilt entrance.' },
+          zh:{ short:'布莱恩特公园与中央车站', addr:'42街与第六大道交口', who:'午间可选分团', title:'布莱恩特公园圣诞市集、中央车站回音廊（可选圣诞秀）', desc:'在布莱恩特公园暖气木屋午餐并逛圣诞市集（12–17点开放），向东步行2个街区即达中央车站体验回音廊，无缝衔接 SUMMIT 入口！长辈可室内喝茶小憩。', note:'<strong>零绕路：</strong>中央车站地下大厅直通 SUMMIT 云端观景台入口。' }
         },
-        { lat:40.7484, lng:-73.9857, time:'3:45 PM – 5:30 PM', tagType:'', isFood:false,
-          en:{ short:'Empire State Building', addr:'20 W 34th St, New York, NY', who:'All Seven · 4:33 PM Sunset', title:'Empire State Building — Daylight → Sunset → Night', desc:'Timed entry at 3:45 PM captures 3 skylines on one ticket! Elevators reach the 2nd-fl King Kong museum, the heated indoor 80th-fl glass gallery (perfect for seniors), and the 86th-fl open deck.', note:'<strong>Save $245:</strong> Stick to 86th Floor Main Deck (skip +$35/person 102nd upgrade).' },
-          zh:{ short:'帝国大厦', addr:'20 W 34th St, New York, NY', who:'全家七人 · 16:33日落', title:'帝国大厦登顶：一票尽览白昼、日落与圣诞夜景', desc:'15:45入场，直达2层金刚巨手展厅、80层全封闭暖气全景玻璃厅（长辈极舒适）及86层经典露天观景台！', note:'<strong>立省 $245：</strong>只买86层主票，无需每人加$35升102层。' },
-          cta:[{ en:'Official ESB Tickets', zh:'帝国大厦官网购票', url:'https://www.esbnyc.com/buy-tickets', primary:true }]
+        { lat:40.7530, lng:-73.9786, time:'3:45 PM – 5:30 PM', tagType:'', isFood:false,
+          en:{ short:'SUMMIT One Vanderbilt', addr:'45 E 42nd St (Grand Central), New York, NY', who:'All Seven · 4:33 PM Sunset', title:'SUMMIT One Vanderbilt — Daylight → Sunset → Night', desc:'Timed entry at 3:45 PM captures daylight, the 4:33 PM sunset & glittering Christmas skyline—looking directly AT the Empire State & Chrysler Buildings! Three fully heated glass-wrapped sky floors (91–93F) with mirrored infinity rooms, floating silver balloons & full wheelchair access.', note:'<strong>Save $140 + Dress Tip:</strong> Book standard SUMMIT Experience (skip +$20/person Ascent add-on). Wear pants/shorts & flat shoes for the mirrored floors!' },
+          zh:{ short:'SUMMIT 云端观景台', addr:'45 E 42nd St（中央车站旁）', who:'全家七人 · 16:33日落', title:'SUMMIT One Vanderbilt 云端观景台：一票尽览日落与夜景', desc:'15:45入场，直面帝国大厦与克莱斯勒大厦璀璨圣诞夜景！91–93层三层全暖气玻璃高空展厅（对长辈极友好，全程无障碍），含千尺镜面迷宫与悬浮银球空间，孩子超爱！', note:'<strong>省$140 + 穿搭提示：</strong>买标准 SUMMIT Experience 门票即可（省去每人+$20 Ascent 电梯）。因地面为镜面，建议穿长裤和平底鞋！' },
+          cta:[{ en:'Official SUMMIT Tickets', zh:'SUMMIT 官网购票', url:'https://summitov.com/', primary:true }]
         },
         { lat:40.7606, lng:-73.8300, time:'6:30 PM – 9:30 PM', tagType:'meal', isFood:true,
           en:{ short:'CheLi Flushing', addr:'136-20 38th Ave, Flushing, NY', who:'Flushing Meal IV · Optional Wicked', title:'Christmas Night Feast · CheLi (+ Optional 7 PM Wicked)', desc:'Michelin-listed Shanghainese at CheLi (Dongpo pork belly, Longjing tea chicken) + warm taro balls at Meet Fresh—or seniors rest early while adults + kids catch <em>Wicked</em>’s special Christmas Night Broadway show!', note:'<strong>Book Today:</strong> Reserve CheLi on Resy — see Food tab for dish photos.' },
@@ -912,10 +912,10 @@
         links:[{ en:'Official NYBG Tickets', zh:'植物园官方购票', url:'https://www.nybg.org/event/holiday-train-show/', primary:true }]
       },
       {
-        photo:'esb',
-        en:{ k:'Open Christmas Day 10 AM – 10 PM · Grand Central', t:'SUMMIT One Vanderbilt & Nintendo NY', d:'Three floors of mirrored infinity rooms & floating silver balloons 1,000+ ft up next to Grand Central—plus the 2-story Nintendo flagship at Rockefeller.', s:'Kids 10 & 13 Split: Easy midday thrill for the kids + 1 adult while seniors relax warmly at Grand Central or head back to the hotel.' },
-        zh:{ k:'圣诞节全天开放 · 中央车站旁', t:'SUMMIT 云端镜面观景台 & 任天堂旗舰店', d:'中央车站旁千尺高空镜面迷宫与悬浮银球空间，外加洛克菲勒广场两层任天堂纽约旗舰店，青少年狂喜！', s:'青少年分团推荐：午后一位大人带两娃打卡，长辈在温暖咖啡馆或酒店悠闲小憩。' },
-        links:[{ en:'SUMMIT Tickets', zh:'SUMMIT 官网', url:'https://summitov.com/', primary:true }, { en:'Nintendo NY', zh:'任天堂旗舰店', url:'https://www.nintendonyc.com/', primary:false }]
+        photo:'met',
+        en:{ k:'Open Christmas Eve · 100% Indoors · Across From The Met', t:'Natural History Museum & Nintendo NY', d:'Dinosaurs, the Giant Blue Whale & Hayden Planetarium inside the heated American Museum of Natural History (great rainy-day backup Dec 24!)—plus the 2-story Nintendo flagship at Rockefeller.', s:'Rain-Proof Split: Huge hit for ages 10 & 13 with full elevator & wheelchair access for seniors.' },
+        zh:{ k:'平安夜开放 · 全室内防雨 · 大都会正对面', t:'美国自然历史博物馆 & 任天堂旗舰店', d:'震撼恐龙化石、巨型蓝鲸与天文馆，紧邻中央公园西侧（12/24雨天绝佳室内备选！）；另加洛克菲勒两层任天堂纽约旗舰店，孩子狂喜！', s:'雨天/分团优选：全室内恒温、电梯与轮椅齐全，三代皆宜。' },
+        links:[{ en:'AMNH Tickets', zh:'自然博物馆官网', url:'https://www.amnh.org/plan-your-visit', primary:true }, { en:'Nintendo NY', zh:'任天堂旗舰店', url:'https://www.nintendonyc.com/', primary:false }]
       }
     ];
 
@@ -926,9 +926,9 @@
         links:[{ en:'Official Met Tickets', zh:'大都会官网购票', url:'https://www.metmuseum.org/plan-your-visit/admission-tickets', primary:true }, { en:'SpotHero UES', zh:'上东区停车优惠', url:'https://spothero.com/search?kind=destination&id=48155', primary:false }]
       },
       {
-        en:{ t:'Empire State Building (86th Fl)', s:'Save $245 Skipping 102nd', p:'<strong>~$296 for all 7:</strong> 86th Floor includes heated 80th-fl glass gallery + open 86th deck.', n:['<strong>Best Value:</strong> Skip the +$35/person 102nd add-on—saves $245!', '<strong>Sunset Hack:</strong> Enter at 3:45 PM Dec 25 for Daylight, 4:33 PM Sunset & Night on one ticket.'] },
-        zh:{ t:'帝国大厦（86层主观景台）', s:'跳过102层立省 $245', p:'<strong>全家7人约 $296：</strong>已含80层全封闭暖气玻璃展厅 + 86层经典露天观景台。', n:['<strong>性价比之选：</strong>无需每人+$35升级102层，全家直接省下 $245！', '<strong>一票三景：</strong>12/25 订 15:45 场次，白昼、16:33日落、圣诞夜景全收。'] },
-        links:[{ en:'Official ESB Tickets', zh:'帝国大厦官网', url:'https://www.esbnyc.com/buy-tickets', primary:true }, { en:'Undercover Tourist', zh:'授权折扣比价', url:'https://www.undercovertourist.com/new-york/empire-state-building/', primary:false }]
+        en:{ t:'SUMMIT One Vanderbilt (91–93F)', s:'Save $140 Skipping Ascent', p:'<strong>~$340–$360 for all 7:</strong> 6 Adult/Senior/13yo + 1 Youth (ages 6–12) for standard <em>SUMMIT Experience</em> (all 3 heated indoor sky levels).', n:['<strong>Best Value:</strong> Skip the +$20/person Ascent glass elevator add-on—saves $140! (Not on CityPASS; check AAA for member discounts.)', '<strong>Sunset & Dress Tip:</strong> Book 3:45 PM Dec 25 for the 4:33 PM sunset; wear pants/shorts & flat shoes for mirrored floors.'] },
+        zh:{ t:'SUMMIT One Vanderbilt 云端观景台', s:'跳过 Ascent 立省 $140', p:'<strong>全家7人约 $340–$360：</strong>6张成人票（含长辈与13岁）+ 1张儿童票（6–12岁），含91–93层三层全暖气云端空间。', n:['<strong>性价比之选：</strong>无需每人+$20加购 Ascent 观光电梯，全家立省 $140！（不参与 CityPASS，可查 AAA 会员折扣。）', '<strong>日落与穿搭：</strong>12/25 订 15:45 场次收尽16:33日落与夜景；镜面地板建议穿长裤和平底鞋。'] },
+        links:[{ en:'Official SUMMIT Tickets', zh:'SUMMIT 官网购票', url:'https://summitov.com/', primary:true }]
       },
       {
         en:{ t:'Rockefeller Rink & American Dream', s:'Save 15–25% Online', p:'<strong>Rink:</strong> Book 9:00–9:30 AM to save $60–$120. <strong>Am. Dream:</strong> Bundle SEA LIFE + Dream Wheel.', n:['<strong>Rockefeller:</strong> Check Chase Freedom Offers for cardmember perks; Tree viewing is always free.', '<strong>American Dream:</strong> Online advance tickets beat gate pricing; compare Tripster & Groupon.'] },
@@ -945,7 +945,7 @@
     const RADAR_ROWS = [
       { en:'The Met Museum', zh:'大都会艺术博物馆', cells:[['t-closed','Closed Wed','周三闭馆'],['t-best','Scheduled · 10a–5p','已安排 · 10–17点'],['t-closed','Closed Christmas','圣诞闭馆'],['t-open','Open 10a–9p','开放']] },
       { en:'Rockefeller Tree & Rink', zh:'洛克菲勒圣诞树与滑冰', cells:[['t-open','Open','开放'],['t-note','Peak Crowds','高峰拥挤'],['t-best','Scheduled · Lit 24h','已安排 · 24h亮灯'],['t-open','Open','开放']] },
-      { en:'Empire State Building', zh:'帝国大厦观景台', cells:[['t-open','Open 365d','全年开放'],['t-open','Open 365d','全年开放'],['t-best','Scheduled · 3:45p','已安排 · 15:45日落'],['t-open','Open 365d','全年开放']] },
+      { en:'SUMMIT One Vanderbilt', zh:'SUMMIT 云端观景台', cells:[['t-open','Open','开放'],['t-open','Open','开放'],['t-best','Scheduled · 3:45p','已安排 · 15:45日落'],['t-open','Open','开放']] },
       { en:'Rockettes & Broadway', zh:'无线电城与百老汇', cells:[['t-open','Full Slate','全线演出'],['t-open','Rockettes / Lion King','圣诞秀 / 狮子王'],['t-open','Rockettes / Wicked','圣诞秀 / Wicked'],['t-open','Full Slate','全线演出']] },
       { en:'American Dream (NJ)', zh:'新泽西美国梦商场', cells:[['t-open','Full Open','全馆开放'],['t-note','Early Close ~7p','约19点早关'],['t-note','Retail Closed','商铺闭店'],['t-best','Scheduled · Return','已安排 · 顺路返程']] },
       { en:'Flushing Chinatown', zh:'法拉盛中餐美食', cells:[['t-best','Dim Sum & Hot Pot','早茶与海底捞'],['t-best','Jiang Nan Eve Feast','江南平安夜宴'],['t-best','CheLi Christmas','浙里圣诞大餐'],['t-best','Farewell Dim Sum','敦城告别早茶']] }
@@ -953,7 +953,7 @@
 
     const BUDGET_ITEMS = [
       { id:'met', cat:'attractions', cost:143, en:'The Met Museum (2 Ad + 3 Sr + 13yo + 10yo Free)', zh:'大都会博物馆（2成人+3长辈+13岁学生+10岁免费）' },
-      { id:'esb', cat:'attractions', cost:296, en:'Empire State Building — 86th Floor (All 7)', zh:'帝国大厦 86层主票（全家7人）' },
+      { id:'summit', cat:'attractions', cost:350, en:'SUMMIT One Vanderbilt — Sunset Experience (All 7)', zh:'SUMMIT 云端观景台日落标准票（全家7人）' },
       { id:'rink', cat:'attractions', cost:216, en:'Rockefeller Morning Ice Skating + Rentals (4)', zh:'洛克菲勒早场滑冰含租鞋（4位）' },
       { id:'nick', cat:'attractions', cost:180, en:'American Dream — Nickelodeon Universe (3)', zh:'美国梦室内游乐园 Nickelodeon Universe（3人）' },
       { id:'wheel', cat:'attractions', cost:168, en:'American Dream — Heated Dream Wheel (All 7)', zh:'美国梦300尺恒温摩天轮（全家7人）' },
@@ -961,7 +961,7 @@
       { id:'pedicab', cat:'attractions', cost:110, en:'Central Park Blanketed Pedicabs (2)', zh:'中央公园带毛毯观光三轮车（2辆）' },
       { id:'rockettes', cat:'shows', cost:460, en:'Optional Show: Radio City Rockettes (4)', zh:'可选演出：无线电城圣诞秀 Rockettes（4人）' },
       { id:'broadway', cat:'shows', cost:560, en:'Optional Show: Broadway Wicked / Lion King (4)', zh:'可选演出：百老汇《Wicked / 狮子王》（4人）' },
-      { id:'summit', cat:'shows', cost:190, en:'Optional Split: SUMMIT One Vanderbilt (4)', zh:'可选分团：SUMMIT 云端观景台（4人）' },
+      { id:'amnh', cat:'shows', cost:175, en:'Optional Indoor: Natural History Museum (All 7)', zh:'可选室内备选：美国自然历史博物馆（全家7人）' },
       { id:'nybg', cat:'shows', cost:140, en:'Optional Senior Calm: NYBG Train Show (4)', zh:'长辈悠闲可选：纽约植物园圣诞火车展（4人）' },
       { id:'food', cat:'food', cost:960, en:'Four Flushing Chinese Feasts + Lunches', zh:'四顿法拉盛中餐盛宴与午餐（约$240/天）' },
       { id:'hotel', cat:'lodging', cost:1260, en:'DoubleTree LGA Rooms (est. 2 rooms × 3 nights)', zh:'希尔顿逸林酒店客房估算（2间×3晚）' }
@@ -972,7 +972,7 @@
         enTitle:'Priority Bookings (Five Days Out)', zhTitle:'立即预订清单（出发倒计时5天）',
         items:[
           { id:'c1', en:'Rockefeller Rink — Dec 25 morning (9:00–10:30 AM) + rentals', zh:'洛克菲勒滑冰场 — 12/25 早场（9:00–10:30）含租鞋', url:'https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/', enL:'Book ↗', zhL:'预订 ↗' },
-          { id:'c2', en:'Empire State Building — Dec 25 timed entry at 3:45 PM', zh:'帝国大厦 — 12/25 预约 15:45 日落场次', url:'https://www.esbnyc.com/buy-tickets', enL:'Book ↗', zhL:'预订 ↗' },
+          { id:'c2', en:'SUMMIT One Vanderbilt — Dec 25 timed entry at 3:45 PM (wear pants & flat shoes)', zh:'SUMMIT 云端观景台 — 12/25 预约 15:45 日落场次（穿长裤与平底鞋）', url:'https://summitov.com/', enL:'Book ↗', zhL:'预订 ↗' },
           { id:'c3', en:'Flushing tables for 7: Jiang Nan (Dec 24) & CheLi (Dec 25)', zh:'法拉盛7人圆桌：江南（12/24）与浙里（12/25）', url:'https://resy.com/cities/ny/cheli-flushing', enL:'Resy ↗', zhL:'订位 ↗' },
           { id:'c4', en:'SpotHero UES garage near E 81st–84th St for Dec 24', zh:'SpotHero 预订12/24上东区东81–84街室内车库', url:'https://spothero.com/search?kind=destination&id=48155', enL:'Parking ↗', zhL:'订车位 ↗' },
           { id:'c5', en:'The Met Museum Dec 24 tickets (2 Ad, 3 Sr, 13yo, 10yo Free)', zh:'大都会博物馆12/24门票（2成人、3长辈、13岁学生、10岁免费）', url:'https://www.metmuseum.org/plan-your-visit/admission-tickets', enL:'Met ↗', zhL:'购票 ↗' },
