@@ -11,7 +11,7 @@ DTSTAMP:20261218T230000Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
 SUMMARY:🚨 Book NYC Tickets & Flushing Tables for 7
-DESCRIPTION:Book ASAP:\n1. Rockefeller Rink (Dec 25 morning): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. Empire State Building 86th Fl (Dec 25 3:45 PM): https://www.esbnyc.com/buy-tickets\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. American Dream (Dec 24 1:30-4:30 PM, confirm Eve hours): https://www.americandream.com/\n6. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
+DESCRIPTION:Book ASAP:\n1. Rockefeller Rink (Dec 25 ~5:30 PM evening slot): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/\n2. Empire State Building 86th Fl (Dec 25 3:15 PM): https://www.esbnyc.com/buy-tickets\n3. The Met (Dec 24 10 AM): https://www.metmuseum.org/plan-your-visit/admission-tickets\n4. SpotHero UES Garage (Dec 24): https://spothero.com/search?kind=destination&id=48155\n5. American Dream (Dec 24 1:30-4:30 PM, confirm Eve hours): https://www.americandream.com/\n6. Flushing Dinners for 7: Jiang Nan (718-353-8855 / Resy), CheLi (Resy), Haidilao (917-231-8888)
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d1-drive@travel
@@ -86,49 +86,49 @@ LOCATION:133-42 39th Ave, Flushing, NY 11354
 DESCRIPTION:Leave American Dream by 5:15 PM: GW Bridge east ($23.30) -> Harlem River Dr -> FDR -> free Queensboro Bridge -> Flushing (~60-75 min). Phone: (718) 353-8855 | Michelin-recommended Peking Duck & grilled whole fish.
 END:VEVENT
 BEGIN:VEVENT
-UID:nyc2026-d3-rock@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261225T093000
-DTEND;TZID=America/New_York:20261225T114500
-SUMMARY:⛸️ Rockefeller Christmas Tree & Morning Ice Skating
-LOCATION:45 Rockefeller Plaza, New York, NY 10111
-DESCRIPTION:Tree lit 24 HOURS on Christmas Day! NYC street parking meters are FREE Dec 25 ($9 Congestion below 60th still applies). Seniors watch warmly from Channel Gardens / 30 Rock Concourse.
-END:VEVENT
-BEGIN:VEVENT
 UID:nyc2026-d3-5th@travel
-DTSTAMP:20261222T120000Z
-DTSTART;TZID=America/New_York:20261225T114500
-DTEND;TZID=America/New_York:20261225T124500
+DTSTAMP:20261222T150000Z
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T113000
 SUMMARY:🎄 5th Ave Holiday Windows & St. Patrick's Cathedral
 LOCATION:Fifth Ave & 50th St, New York, NY 10022
-DESCRIPTION:Right across from the Rockefeller Tree: Saks, Cartier & Bergdorf windows, then step inside St. Patrick's Cathedral (moved from Dec 24).
+DESCRIPTION:Saks, Cartier & Bergdorf windows, then step inside St. Patrick's Cathedral. NYC street parking meters are FREE Dec 25 ($9 Congestion below 60th still applies).
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d3-bryant@travel
-DTSTAMP:20261222T120000Z
-DTSTART;TZID=America/New_York:20261225T130000
-DTEND;TZID=America/New_York:20261225T151500
+DTSTAMP:20261222T150000Z
+DTSTART;TZID=America/New_York:20261225T114500
+DTEND;TZID=America/New_York:20261225T144500
 SUMMARY:❄️ Grand Central Whispering Gallery & Bryant Park Winter Village
 LOCATION:42nd St & 6th Ave, New York, NY 10018
-DESCRIPTION:Warm lunch at Bryant Park Lodge & Holiday Shops (open 12-5 PM Christmas Day), then test Grand Central's Whispering Gallery outside Oyster Bar. ESB is a 5-min drive/cab down 5th Ave.
+DESCRIPTION:Warm lunch at Bryant Park Lodge & Holiday Shops (open 12-5 PM Christmas Day), then Grand Central's Whispering Gallery outside Oyster Bar. Leave by 2:50 PM for the 3:15 ESB entry (5-min drive/cab).
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d3-esb@travel
-DTSTAMP:20261222T120000Z
-DTSTART;TZID=America/New_York:20261225T154500
-DTEND;TZID=America/New_York:20261225T173000
-SUMMARY:🌆 Empire State Building — Daylight → 4:33 PM Sunset → Night
+DTSTAMP:20261222T150000Z
+DTSTART;TZID=America/New_York:20261225T151500
+DTEND;TZID=America/New_York:20261225T170000
+SUMMARY:🌆 Empire State Building — Daylight → 4:33 PM Sunset → City Lights
 LOCATION:20 W 34th St, New York, NY 10001
-DESCRIPTION:Timed entry 3:45 PM catches Daylight, 4:33 PM Sunset & Christmas lights on one ticket. 2nd-fl King Kong exhibit, heated indoor 80th-fl glass gallery (great for seniors) & open-air 86th-fl deck. Buy 86th Floor only (skip +$35 102nd). Book: https://www.esbnyc.com/buy-tickets
+DESCRIPTION:Timed entry 3:15 PM catches Daylight, the 4:33 PM Sunset & first city lights. 2nd-fl King Kong exhibit, heated indoor 80th-fl glass gallery (great for seniors) & open-air 86th-fl deck. Buy 86th Floor only (skip +$35 102nd). Book: https://www.esbnyc.com/buy-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc2026-d3-rock@travel
+DTSTAMP:20261222T150000Z
+DTSTART;TZID=America/New_York:20261225T171500
+DTEND;TZID=America/New_York:20261225T184500
+SUMMARY:⛸️ Rockefeller Christmas Tree Lit Up & Evening Ice Skating
+LOCATION:45 Rockefeller Plaza, New York, NY 10111
+DESCRIPTION:Tree glowing after dark! Skaters take a ~5:30 PM rink slot under the tree (evening slots sell out - book now); seniors watch warmly from Channel Gardens / 30 Rock Concourse. Book: https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d3-dinner@travel
-DTSTAMP:20261218T230000Z
-DTSTART;TZID=America/New_York:20261225T183000
-DTEND;TZID=America/New_York:20261225T203000
+DTSTAMP:20261222T150000Z
+DTSTART;TZID=America/New_York:20261225T193000
+DTEND;TZID=America/New_York:20261225T213000
 SUMMARY:🏮 Flushing Meal #4: Christmas Night Dinner at CheLi + Meet Fresh
 LOCATION:136-20 38th Ave, Flushing, NY 11354
-DESCRIPTION:Michelin-listed Shanghainese (Longjing tea chicken, braised pork belly) followed by warm taro balls at Meet Fresh!
+DESCRIPTION:Michelin-listed Shanghainese (Longjing tea chicken, braised pork belly) followed by warm taro balls at Meet Fresh! Optional: adults + kids walk 7 min from Rockefeller to Wicked's 7 PM show while seniors head to dinner.
 END:VEVENT
 BEGIN:VEVENT
 UID:nyc2026-d4-dimsum@travel

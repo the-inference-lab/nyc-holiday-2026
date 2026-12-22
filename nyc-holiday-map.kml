@@ -77,15 +77,10 @@
     </Folder>
 
     <Folder>
-      <name>Day 3 · Fri Dec 25 (Christmas Day — Rockefeller, 5th Ave &amp; Empire State)</name>
-      <Placemark>
-        <name>🎄 Rockefeller Christmas Tree &amp; The Rink</name>
-        <description>45 Rockefeller Plaza, New York, NY 10111. Tree lit 24 HOURS on Christmas Day! Book morning skate slot: https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/</description>
-        <Point><coordinates>-73.9784,40.7587,0</coordinates></Point>
-      </Placemark>
+      <name>Day 3 · Fri Dec 25 (Christmas Day — 5th Ave, Empire State &amp; Rockefeller Night)</name>
       <Placemark>
         <name>⛪ St. Patrick&apos;s Cathedral &amp; 5th Ave Holiday Windows</name>
-        <description>Fifth Ave &amp; 50th St. Right across from the Rockefeller Tree — Bergdorf, Cartier &amp; Saks windows plus St. Patrick&apos;s Cathedral (moved from Dec 24).</description>
+        <description>Fifth Ave &amp; 50th St. 10:00 AM start — Bergdorf, Cartier &amp; Saks windows plus St. Patrick&apos;s Cathedral (moved from Dec 24).</description>
         <Point><coordinates>-73.9760,40.7585,0</coordinates></Point>
       </Placemark>
       <Placemark>
@@ -94,9 +89,14 @@
         <Point><coordinates>-73.9832,40.7536,0</coordinates></Point>
       </Placemark>
       <Placemark>
-        <name>🌆 Empire State Building (3:45 PM Sunset!)</name>
-        <description>20 W 34th St, New York, NY 10001. Open 365 days! Enter 3:45 PM for Daylight → 4:33 PM Sunset → Night. Heated indoor 80th-fl gallery for seniors + open-air 86th-fl deck. Buy 86th Floor only (skip +$35 102nd). Book: https://www.esbnyc.com/buy-tickets</description>
+        <name>🌆 Empire State Building (3:15 PM Sunset!)</name>
+        <description>20 W 34th St, New York, NY 10001. Open 365 days! Enter 3:15 PM for Daylight → 4:33 PM Sunset → City Lights. Heated indoor 80th-fl gallery for seniors + open-air 86th-fl deck. Buy 86th Floor only (skip +$35 102nd). Book: https://www.esbnyc.com/buy-tickets</description>
         <Point><coordinates>-73.9857,40.7484,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>🎄 Rockefeller Christmas Tree &amp; Evening Skate (5:15 PM)</name>
+        <description>45 Rockefeller Plaza, New York, NY 10111. Visit 5:15–6:45 PM to see the tree lit after dark + ~5:30 PM evening skate (book early, sells out): https://www.rockefellercenter.com/attractions/the-rink-at-rockefeller-center/</description>
+        <Point><coordinates>-73.9784,40.7587,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>🏮 Christmas Night Feast: CheLi (Flushing)</name>
